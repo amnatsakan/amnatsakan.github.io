@@ -1321,10 +1321,6 @@ section,
   flex-wrap: wrap;
   flex-shrink: 0;
 }
-.info-item{
-  flex-wrap: wrap;
-  flex-shrink: 0;
-}
 
 @media (max-width: 768px) {
   .info-wrap .row {
@@ -1684,8 +1680,36 @@ section,
   color: inherit;
 }
 
-.linkedin-column {
-  margin-left: -60px; /* Adjust this value to reduce the gap */
+/* --- Contact: small-screen stacking & spacing --- */
+#contact .info-item { 
+  gap: 12px;              /* space between icon and text */
+}
+
+/* Phones */
+@media (max-width: 575.98px) {
+  #contact .info-item {
+    flex-direction: column;             /* icon above text */
+    align-items: center !important;
+    text-align: center;
+  }
+  #contact .info-item i {
+    margin-right: 0;                    /* was 15px in desktop row layout */
+    margin-bottom: 8px;                 /* breathing room under icon */
+  }
+  #contact .info-item .text {
+    margin-left: 0 !important;          /* override .ms-3 in HTML */
+  }
+  #contact .info-wrap .row {
+    width: 100% !important;             /* avoid narrow inner rows */
+  }
+  .linkedin-column {
+    margin-left: 0 !important;          /* kill the negative offset on phones */
+  }
+}
+
+/* Tablets: also remove the LinkedIn shift to be safe */
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .linkedin-column { margin-left: 0; }
 }
 /*--------------------------------------------------------------
 # Starter Section Section
