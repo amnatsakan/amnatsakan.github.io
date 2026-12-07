@@ -1,220 +1,138 @@
-<!DOCTYPE html><html lang="en"><head>
-  <!-- Google tag (gtag.js) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js), kept from the current site -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GN4LY8Q58X"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-GN4LY8Q58X');
-</script>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>UAV Prototyping Framework</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
-
-  <!-- Favicons -->
-  <link href="images/Logo.png" rel="icon">
-  <link href="images/Logo.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="css/bootstrap.min.css" rel="stylesheet">
-  <link href="css/bootstrap-icons.css" rel="stylesheet">
-  <link href="css/aos.css" rel="stylesheet">
-  <link href="css/glightbox.min.css" rel="stylesheet">
-  <link href="css/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: DevFolio
-  * Template URL: https://bootstrapmade.com/devfolio-bootstrap-portfolio-html-template/
-  * Updated: Aug 07 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GN4LY8Q58X');</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAV prototyping framework · Aleksandr Mnatsakanyan</title>
+<meta name="description" content="Build, fly, crash, repeat is slow and expensive. I replaced most of that loop with a parametric, simulation-first workflow. Compared with IDS's previous prototyping process, it cut the prototyping cycle by 30% and material cost by 16%, and the prototype was finished in three months.">
+<meta name="author" content="Aleksandr Mnatsakanyan">
+<meta property="og:title" content="UAV prototyping framework · Aleksandr Mnatsakanyan">
+<meta property="og:description" content="Build, fly, crash, repeat is slow and expensive. I replaced most of that loop with a parametric, simulation-first workflow. Compared with IDS's previous prototyping process, it cut the prototyping cycle by 30% and material cost by 16%, and the prototype was finished in three months.">
+<meta property="og:image" content="https://amnats.me/img/uav-render.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/uav.css">
 </head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="">Aleksandr Mnatsakanyan</a>
+  <nav aria-label="Main"><ul>
+    <li class="hide-sm"><a href="index.html#work">Work</a></li>
+    <li class="hide-sm"><a href="index.html#experience">Experience</a></li>
+    <li class="hide-sm"><a href="index.html#about">About</a></li>
+    <li><a class="cta" href="index.html#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
 
-<body class="portfolio-details-page">
+<main id="main"><div class="wrap">
+  <section class="p-hero">
+    <a class="crumb mono" href="index.html#work">← All work</a>
+    <h1 class="rv">Prototyping a UAV in simulation first</h1>
+    <p class="outcome rv">Build, fly, crash, repeat is slow and expensive. I replaced most of that loop with a parametric, simulation-first workflow. Compared with IDS's previous prototyping process, it cut the prototyping cycle by 30% and material cost by 16%, and the prototype was finished in three months.</p><p style="margin-top:16px"><span class="nda">NDA: only public, non-sensitive material is shown</span></p>
+    <dl class="facts rv"><div><dt class='mono'>Company</dt><dd>IDS – Intelligent Defense Solutions</dd></div><div><dt class='mono'>Where</dt><dd>Yerevan, Armenia</dd></div><div><dt class='mono'>When</dt><dd>May – Aug 2025</dd></div><div><dt class='mono'>Role</dt><dd>R&amp;D engineer</dd></div></dl>
+  </section>
+  <div class="p-cover rv"><img src="img/uav-render.jpg" alt="Render of the flying-wing UAV" width="1600" height="900"></div>
 
-  <header id="header" class="header d-flex align-items-center sticky-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+  <div class="p-body rv"><h2><span class="no mono">01</span>The problem</h2><div class="txt">
+    <h3>Every question cost an airframe</h3>
+    <p>Traditional UAV prototyping answers design questions by building an airframe, flying it, and often crashing it. Each pass through that loop is slow and costly, and most of what it teaches could have been learned before anything was built.</p>
+    <h3>Move the loop into simulation</h3>
+    <p>I set up a workflow in which the geometry, the aerodynamics, the flight stability and the structure are all checked in simulation first, so that the loop of trying and changing runs on a computer and the build happens once the design has already been through it.</p>
+  </div></div>
+  <div class="p-wide"><div class="loops rv">
+    <div class="loop"><h3>Before</h3><ol><li>Design</li><li>Build</li><li>Fly</li><li class="bad">Crash</li><li class="sep">↻</li><li>Redesign</li><li>Build</li><li>Fly</li><li class="bad">Crash</li><li class="sep">↻</li><li class="bad">and again</li></ol></div>
+    <div class="loop"><h3>After</h3><ol><li class="sim">Parametric model</li><li class="sim">Aerodynamics</li><li class="sim">Stability</li><li class="sim">Structure</li><li class="sep">↻ in simulation</li><li>Build</li><li>Fly</li></ol></div>
+  </div></div>
 
-      <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.png" alt=""> -->
-        <h1 class="sitename">AM</h1>
-      </a>
+  <div class="p-body rv"><h2><span class="no mono">02</span>Parametric geometry</h2><div class="txt">
+    <h3>One model, driven by a table</h3>
+    <p>The airframe is a flying wing modeled in SolidWorks so that a handful of numbers, such as span, sweep and twist, define the whole shape. The model is connected to STAR-CCM+ and HEEDS, so the optimizer can change those numbers and get a new airframe to analyze without anyone redrawing it.</p>
+  </div></div>
+  <div class="p-wide figs">
+    <figure class="rv wide" data-zoom><div class="frame "><img src="img/uav-cad.jpg" alt="SolidWorks model of the flying wing next to the table of dimensions that drives it" loading="lazy" decoding="async"></div><figcaption>Parametric SolidWorks model and its driving table.</figcaption></figure>
+  </div>
 
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="index.html#hero">Home<br></a></li>
-          <li><a href="index.html#resume">Resume</a></li>
-          <li><a href="index.html#projects">Projects</a></li>
-          <li><a href="index.html#contact">Contact</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
+  <div class="p-body rv"><h2><span class="no mono">03</span>Aerodynamics</h2><div class="txt">
+    <h3>Screen cheaply, then solve properly</h3>
+    <p>Candidate airfoils were screened in XFLR5 first. The shortlisted geometry then went through CFD in STAR-CCM+ Design Manager, with HEEDS exploring the design space across the driving dimensions.</p>
+  </div></div>
+  <div class="p-wide figs">
+    <figure class="rv " data-zoom><div class="frame "><img src="img/uav-xflr5.jpg" alt="XFLR5 window with airfoil polar plots" loading="lazy" decoding="async"></div><figcaption>XFLR5 airfoil polars.</figcaption></figure>
+    <figure class="rv " data-zoom><div class="frame "><img src="img/uav-heeds.jpg" alt="HEEDS window with CFD scenes and a parallel coordinates plot of the design sweep" loading="lazy" decoding="async"></div><figcaption>HEEDS optimization sweep.</figcaption></figure>
+  </div>
 
-    </div>
-  </header>
+  <div class="p-body rv"><h2><span class="no mono">04</span>Stability before any build</h2><div class="txt">
+    <h3>Will it fly straight?</h3>
+    <p>A flying wing has no tail to keep it stable, so stability has to come from the wing itself. Stability derivatives taken from the CFD runs fed a MATLAB state-space model, which showed how each candidate would respond in its longitudinal and lateral modes before any airframe existed. Because of the NDA, this page doesn't say which candidate was built.</p>
+  </div></div>
+  <div class="p-wide figs">
+    <figure class="rv wide" data-zoom><div class="frame pad"><img src="img/uav-matlab.jpg" alt="MATLAB plots of step responses for the short-period, long-period and Dutch-roll modes" loading="lazy" decoding="async"></div><figcaption>Step responses from the MATLAB state-space model: short-period, long-period and Dutch-roll modes, one line per candidate. The Dutch roll is lightly damped: three of the four candidates are still swaying at 50 seconds.</figcaption></figure>
+  </div>
 
-  <main class="main">
-
-    <!-- Page Title -->
-    <div class="page-title" data-aos="fade">
-      <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">UAV Prototyping Framework</h1>
-        <nav class="breadcrumbs">
-          <ol>
-            <li><a href="index.html">Projects</a></li>
-            <li class="current">UAV</li>
-          </ol>
-        </nav>
+<!-- fsim:start -->
+  <div class="p-body rv"><div class="txt">
+    <h3>Disturb it yourself</h3>
+    <p>The same model runs live below, on the outer shape of the airframe exported from the SolidWorks model. Pick a disturbance and the airframe replays what the equations predict, with nothing correcting it: no pilot and no autopilot. Each disturbance wakes up one of the three modes in the plots above, and the playback speed changes so that each one is slow enough to follow.</p>
+  </div></div>
+  <div class="p-wide">
+    <section class="v3d fsim rv" id="fsim" aria-label="Interactive flight-dynamics simulator">
+      <div class="v3d-ctrl">
+        <div class="v3d-btns" role="group" aria-label="Disturbance"><button type="button" data-case="side" aria-pressed="true">Side gust</button><button type="button" data-case="vert" aria-pressed="false">Vertical gust</button><button type="button" data-case="speed" aria-pressed="false">Speed upset</button></div>
+        <div class="v3d-slider"><label for="fsim-strength">Strength</label><input type="range" id="fsim-strength" min="0.5" max="3" step="0.5" value="1"><output id="fsim-strength-out" for="fsim-strength">1.0 m/s</output></div>
+        <div class="v3d-btns"><button type="button" id="fsim-replay">Run again</button></div>
       </div>
-    </div><!-- End Page Title -->
-
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
-
-      <div class="container" data-aos="fade-up">
-
-        <div class="portfolio-details-slider swiper init-swiper">
-          <script type="application/json" class="swiper-config">
-            {
-              "loop": true,
-              "speed": 600,
-              "autoplay": false,
-              "slidesPerView": "auto",
-              "navigation": {
-                "nextEl": ".swiper-button-next",
-                "prevEl": ".swiper-button-prev"
-              },
-              "pagination": {
-                "el": ".swiper-pagination",
-                "type": "bullets",
-                "clickable": true
-              }
-            }
-          </script>
-          <div class="swiper-wrapper align-items-center">
-
-            <div class="swiper-slide">
-              <img src="images/CAD.png" alt="">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="images/XFLR.png" alt="">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="images/HEEDS.png" alt="">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="images/MATLAB.png" alt="">
-            </div>
-
-          </div>
-          <div class="swiper-button-prev"></div>
-          <div class="swiper-button-next"></div>
-          <div class="swiper-pagination"></div>
+      <div class="fsim-grid">
+        <div class="v3d-stage" id="fsim-stage">
+          <canvas id="fsim-canvas" tabindex="0" aria-label="3D view of the airframe responding to the disturbance. Drag to rotate."></canvas>
+          <div class="fsim-tag"><b id="fsim-mode">Dutch-roll mode</b><span id="fsim-rate">slowed 3×</span></div>
+          <div class="v3d-read"><span>t <b id="fsim-time">0.0 s</b></span><span>trim <b>50 m/s</b></span></div>
+          <div class="v3d-hint">Drag to rotate</div>
+          <div class="v3d-fallback" id="fsim-fallback" hidden>The simulator needs WebGL, which this browser has turned off.</div>
         </div>
-
-        <div class="row justify-content-between gy-4 mt-4">
-
-          <div class="col-lg-8" data-aos="fade-up">
-            <div class="portfolio-description">
-              <h2>Problem</h2>
-              <p>
-                Traditional UAV prototyping is costly and time-consuming, relying on physical build-test-crash cycles that slow down iteration and increase expenses. 
-              </p>
-              <h2>Solution</h2>
-              <p>
-                Developed a parametric flying-wing UAV design in SolidWorks, integrated with Star-CCM+ and HEEDS for automated optimization of wing geometry (span, twist, sweep).
-                 Conducted a preliminary airfoil analysis using XFLR5 and aerodynamic and stability analyses and Design Manager, then created MATLAB state-space model to assess flight stability.
-                  Optimized structural design in AN SYS Mechanical for manufacturability and material efficiency. 
-              </p>
-              <h2>Impact</h2>
-              <p>
-                Completed a validated UAV prototype in 3 months-significantly reducing development time and cost compared to standard methods­while creating a reusable, automated workflow adaptable to future UAV models.     
-              </p>
-
-            </div>
-          </div>
-
-          <div class="col-lg-3" data-aos="fade-up" data-aos-delay="100">
-            <div class="portfolio-info">
-              <h3>Project information</h3>
-              <ul>
-                <li><strong>Category</strong> Parametric UAV Design</li>
-                <li><strong>Client</strong>IDS — Intelligent Defense Solutions, Armenia, Yerevan</li>
-                <li><strong>Project duration</strong> May, 2025 - Aug, 2025</li>
-                <li><strong>Skills used</strong> SolidWorks (CAD), Star-CCM+ (CFD), HEEDS (Workflow optimisation), Ansys Mechanical (FEA), XFLR5 (Airfoil Analysis), MATLAB (System Analysis), Design for Manufacturability (CNC, Composites)</li>
-                <!--<li><strong>Project URL</strong> <a href="#">https://rudolflab.com</a></li>
-                <li><a href="https://rudolflab.com" class="btn-visit align-self-start">Visit Website</a></li>-->
-              </ul>
-            </div>
-          </div>
-
+        <div class="fsim-plots">
+          <figure><figcaption><span id="fsim-t1">Sideslip angle</span><b id="fsim-v1"></b></figcaption><canvas id="fsim-c1" role="img" aria-label="Response plot drawn as the run plays"></canvas></figure>
+          <figure><figcaption><span id="fsim-t2">Roll angle</span><b id="fsim-v2"></b></figcaption><canvas id="fsim-c2" role="img" aria-label="Second response plot drawn as the run plays"></canvas></figure>
         </div>
-
       </div>
+      <p class="fsim-say" id="fsim-say" aria-live="polite"></p>
+      <p class="v3d-note">A linear model about level flight at 50 m/s, built from the stability derivatives of the final configuration with the same equations as the MATLAB script. The gray ring marks level flight. Angles are shown at true size; the altitude change is scaled down to fit the view.</p>
+    </section>
+  </div>
+<!-- fsim:end -->
 
-    </section><!-- /Portfolio Details Section -->
+  <div class="p-body rv"><h2><span class="no mono">05</span>Structure</h2><div class="txt">
+    <p>Pressure distributions from the CFD were applied to the structure in ANSYS, to size it for manufacturability and material efficiency. That step is where the 16% saving in material cost came from.</p>
+  </div></div>
 
-  </main>
-
-  <footer id="footer" class="footer accent-background">
-
-    <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Aleksandr</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://www.linkedin.com/in/amnats"><i class="bi bi-linkedin"></i></a>
-        <a href="mailto:a.mnatsakanyan@ufl.edu"><i class="bi bi-envelope"></i></a>
-      </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-      </div>
-    </div>
-
-  </footer>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="js/bootstrap.bundle.min.js"></script>
-  <script src="js/validate.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/typed.umd.js"></script>
-  <script src="js/noframework.waypoints.js"></script>
-  <script src="js/purecounter_vanilla.js"></script>
-  <script src="js/glightbox.min.js"></script>
-  <script src="js/imagesloaded.pkgd.min.js"></script>
-  <script src="js/isotope.pkgd.min.js"></script>
-  <script src="js/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="js/main.js"></script>
-
-
-
-
-</body></html>
+  <div class="p-body rv"><h2><span class="no mono">06</span>The result</h2><div class="txt">
+    <p>The prototype was finished in three months, and the workflow became a new prototyping method at the company that can be reused for future airframes.</p>
+    <div class="metrics"><div><b>−30%</b><span>prototyping cycle vs. the previous process</span></div><div><b>3 months</b><span>to a finished prototype</span></div><div><b>−16%</b><span>material cost vs. the previous process</span></div></div>
+  </div></div>
+  <div class="p-wide"><ol class="pipe rv">
+    <li><b>Parametric CAD</b><span>SolidWorks model driven by a table of dimensions.</span></li>
+    <li><b>Airfoil screening</b><span>XFLR5 polars narrow the candidates.</span></li>
+    <li><b>CFD and optimizer</b><span>STAR-CCM+ with HEEDS explores the design space.</span></li>
+    <li><b>Stability</b><span>CFD derivatives into a MATLAB state-space model.</span></li>
+    <li><b>Structure</b><span>ANSYS, loaded with the CFD pressures.</span></li>
+  </ol></div>
+  <div class="next"><span class="mono muted">Questions about this project? <a href="index.html#contact">Get in touch</a></span><a href="index.html#work">← Home</a></div>
+</div></main>
+<footer class="footer dark"><div class="wrap">
+  <span>&copy; 2026 Aleksandr Mnatsakanyan</span>
+  <span>Gainesville, FL &middot; <a href="https://www.linkedin.com/in/amnats/">LinkedIn</a></span>
+</div></footer>
+<script src="js/site.js"></script>
+<script src="js/three-core.js" defer></script>
+<script src="js/uav-viewer.js" defer></script>
+</body>
+</html>

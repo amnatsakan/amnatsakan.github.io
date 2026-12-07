@@ -1,220 +1,134 @@
-<!DOCTYPE html><html lang="en"><head>
-  <!-- Google tag (gtag.js) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js), kept from the current site -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GN4LY8Q58X"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-GN4LY8Q58X');
-</script>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Bistable Mechanism FEA</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
-
-  <!-- Favicons -->
-  <link href="images/Logo.png" rel="icon">
-  <link href="images/Logo.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="css/bootstrap.min.css" rel="stylesheet">
-  <link href="css/bootstrap-icons.css" rel="stylesheet">
-  <link href="css/aos.css" rel="stylesheet">
-  <link href="css/glightbox.min.css" rel="stylesheet">
-  <link href="css/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: DevFolio
-  * Template URL: https://bootstrapmade.com/devfolio-bootstrap-portfolio-html-template/
-  * Updated: Aug 07 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GN4LY8Q58X');</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bistable façade FEA · Aleksandr Mnatsakanyan</title>
+<meta name="description" content="A parametric LS-DYNA workflow that captures how bistable façade panels snap, validated on 13 physically tested specimens and then used by a collaborator to run 70+ geometries, so new designs can be judged before they are printed.">
+<meta name="author" content="Aleksandr Mnatsakanyan">
+<meta property="og:title" content="Bistable façade FEA · Aleksandr Mnatsakanyan">
+<meta property="og:description" content="A parametric LS-DYNA workflow that captures how bistable façade panels snap, validated on 13 physically tested specimens and then used by a collaborator to run 70+ geometries, so new designs can be judged before they are printed.">
+<meta property="og:image" content="https://amnats.me/video/facade-snap.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/facade.css">
+<link rel="stylesheet" href="css/facade.css">
 </head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="">Aleksandr Mnatsakanyan</a>
+  <nav aria-label="Main"><ul>
+    <li class="hide-sm"><a href="index.html#work">Work</a></li>
+    <li class="hide-sm"><a href="index.html#experience">Experience</a></li>
+    <li class="hide-sm"><a href="index.html#about">About</a></li>
+    <li><a class="cta" href="index.html#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
 
-<body class="portfolio-details-page">
+<main id="main"><div class="wrap">
+  <section class="p-hero">
+    <a class="crumb mono" href="index.html#work">← All work</a>
+    <h1 class="rv">Predicting how a façade snaps</h1>
+    <p class="outcome rv">A parametric LS-DYNA workflow that captures how bistable façade panels snap, validated on 13 physically tested specimens and then used by a collaborator to run 70+ geometries, so new designs can be judged before they are printed.</p>
+    <dl class="facts rv"><div><dt class='mono'>Lab</dt><dd>UF Industrial Engineering</dd></div><div><dt class='mono'>When</dt><dd>May – Sep 2026</dd></div><div><dt class='mono'>Role</dt><dd>Research assistant</dd></div><div><dt class='mono'>With</dt><dd>PI Minhee Kim, PhD researcher Zihan Li</dd></div></dl>
+  </section>
+  <div class="p-cover rv"><video data-auto autoplay muted loop playsinline preload="metadata" poster="video/facade-snap.jpg" width="1280" height="720" aria-label="The simulated specimen being pulled until it snaps and folds, colored by stress"><source src="video/facade-snap.mp4" type="video/mp4"></video></div>
+  <p class="cover-cap rv">The LS-DYNA solve of one specimen, pulled 40 mm. Color is von Mises stress.</p>
 
-  <header id="header" class="header d-flex align-items-center sticky-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+  <div class="p-body rv"><h2><span class="no mono">01</span>What it is</h2><div class="txt">
+    <h3>A panel that holds two shapes</h3>
+    <p>Adaptive building façades can be built from hinged, curved beams that snap from one stable shape to another, so a panel opens or closes with a small push and then stays there without power. The specimen here is one unit of such a panel: a flat frame that folds out of its plane when one edge is pulled.</p>
+    <h3>Why it needs a model</h3>
+    <p>The snap is extremely sensitive to geometry. Beam height, thickness and length, and the width, radius and thickness of the hinges all change when it snaps and how hard it pushes back. Mapping that with printed specimens alone is slow and expensive, and without a model there is no quick way to know how a new design will behave before it is printed and tested.</p>
+  </div></div>
+  <div class="p-wide figs">
+    <figure class="rv wide" data-zoom><div class="frame "><img src="img/facade-two-states.jpg" alt="The simulated specimen flat at rest and folded after the pull, with rigid parts in gray and flexible parts in orange" loading="lazy" decoding="async"></div><figcaption>The same specimen before and after the pull, from the simulation. Gray parts are modeled as PLA, orange parts as TPU.</figcaption></figure>
+  </div>
 
-      <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.png" alt=""> -->
-        <h1 class="sitename">AM</h1>
-      </a>
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="index.html#hero">Home<br></a></li>
-          <li><a href="index.html#resume">Resume</a></li>
-          <li><a href="index.html#projects">Projects</a></li>
-          <li><a href="index.html#contact">Contact</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
-
-    </div>
-  </header>
-
-  <main class="main">
-
-    <!-- Page Title -->
-    <div class="page-title" data-aos="fade">
-      <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">Parametric FEA of Multistable Compliant Building Façades</h1>
-        <nav class="breadcrumbs">
-          <ol>
-            <li><a href="index.html">Projects</a></li>
-            <li class="current">Parametric FEA</li>
-          </ol>
-        </nav>
+  <div class="p-body rv"><h2><span class="no mono">02</span>How it snaps</h2><div class="txt">
+    <h3>Pull one edge, watch the force</h3>
+    <p>In the test, one edge of the specimen is pulled sideways while the opposite side is held, and the force is recorded. The simulation does the same: 40 mm of travel in one second, solved in LS-DYNA as a nonlinear, large-deformation transient problem. The force climbs, drops as the curved beams snap through, climbs again and drops again, while the frame above them folds up out of the plane.</p>
+    <p>Drag the slider to move through the solve. The model below is the mesh that was solved, not an illustration.</p>
+  </div></div>
+  <div class="p-wide">
+    <section class="v3d f3d rv" id="f3d" aria-label="Interactive model of the specimen snapping">
+      <div class="v3d-stage" id="f3d-stage">
+        <img class="v3d-poster" src="img/facade-3d-poster.jpg" alt="The simulated specimen folded at the end of the pull" loading="lazy" decoding="async">
+        <canvas id="f3d-canvas" tabindex="0" aria-label="3D model of the specimen. Drag to rotate."></canvas>
+        <div class="f3d-legend" id="f3d-legend" data-mode="stress"><span class="s">0 <i></i> 1 MPa+</span><span class="m"><b style="background:#c9ced6"></b>PLA <b style="background:#e2522b;margin-left:8px"></b>TPU</span></div>
+        <div class="v3d-read"><span>Pulled <b id="f3d-mm">0.0 mm</b></span><span>Force <b id="f3d-n">0.0 N</b></span></div>
+        <div class="v3d-hint">Drag to rotate</div>
+        <div class="v3d-fallback" id="f3d-fallback" hidden>The 3D model needs WebGL and a current browser. The video at the top of the page shows the same solve.</div>
       </div>
-    </div><!-- End Page Title -->
-
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
-
-      <div class="container" data-aos="fade-up">
-
-        <div class="portfolio-details-slider swiper init-swiper">
-          <script type="application/json" class="swiper-config">
-            {
-              "loop": true,
-              "speed": 600,
-              "autoplay": false,
-              "slidesPerView": "auto",
-              "navigation": {
-                "nextEl": ".swiper-button-next",
-                "prevEl": ".swiper-button-prev"
-              },
-              "pagination": {
-                "el": ".swiper-pagination",
-                "type": "bullets",
-                "clickable": true
-              }
-            }
-          </script>
-          <div class="swiper-wrapper align-items-center">
-
-            <div class="swiper-slide">
-              <img src="images/Parametric_optimization.png" alt="">
-            </div>
-
-            <div class="swiper-slide">
-              <video controls autoplay muted loop>
-                <source src="images/Shrimp.mp4" type="video/mp4">
-              </video>
-            </div>
-
-            <div class="swiper-slide">
-              <img src="images/Data.png" alt="">
-            </div>
-
-          </div>
-          <div class="swiper-button-prev"></div>
-          <div class="swiper-button-next"></div>
-          <div class="swiper-pagination"></div>
-        </div>
-
-        <div class="row justify-content-between gy-4 mt-4">
-
-          <div class="col-lg-8" data-aos="fade-up">
-            <div class="portfolio-description">
-              <h2>Problem</h2>
-              <p>
-                Structures with  bi-stable behavior are extremely sensitive to small geometric changes.
-                 Mapping out how geometry drives response by testing physical specimens alone is expensive and slow,
-                  and without a validated numerical model there's no quick way to know how a new design will behave before you print and test it. 
-              </p>
-              <h2>Solution</h2>
-              <p>
-                Converted the idealized bistable-beam geometry into an FEA-ready parametric model that could be  solved on a consistent basis.
-                 Built the FEA model to solve the nonlinear, large-deformation transient problem needed to capture the force-displacement curve.
-                  Extracted the reaction-force output mimicking the real experimental setup, processed it, and compared it directly against the physical test data.
-              </p>
-              <h2>Impact</h2>
-              <p>
-                The FE model matched the experimental force-displacement curves closely, which gives the team a validated way to predict bistable behavior, without the need to fabricate and test a new physical specimen for every design variant.     
-              </p>
-
-            </div>
-          </div>
-
-          <div class="col-lg-3" data-aos="fade-up" data-aos-delay="100">
-            <div class="portfolio-info">
-              <h3>Project information</h3>
-              <ul>
-                <li><strong>Category</strong> Parametric Design</li>
-                <li><strong>Client</strong> Department of Industrial Engineering, University of Florida, Gainesville, Florida</li>
-                <li><strong>Project duration</strong> May, 2026 - Sep, 2026</li>
-                <li><strong>Skills used</strong> SolidWorks (CAD), Ansys Mechanical (FEM), LS-DYNA (Nonlinear Analysis), MATLAB (Data Analysis), Excel (Data Analysis)</li>
-                <!--<li><strong>Project URL</strong> <a href="#">https://rudolflab.com</a></li>
-                <li><a href="https://rudolflab.com" class="btn-visit align-self-start">Visit Website</a></li>-->
-              </ul>
-            </div>
-          </div>
-
-        </div>
-
+      <div class="v3d-ctrl">
+        <div class="v3d-slider"><label for="f3d-pull">Pull the edge</label><input id="f3d-pull" type="range" min="0" max="1000" value="0" step="1" aria-valuetext="Pulled 0 millimetres"></div>
+        <div class="v3d-btns"><button type="button" id="f3d-play">Play</button><button type="button" id="f3d-stress" aria-pressed="true">Stress</button><button type="button" id="f3d-mat" aria-pressed="false">Materials</button><button type="button" id="f3d-mesh" aria-pressed="false">Mesh</button></div>
       </div>
+      <div class="f3d-plot"><p class="f3d-key"><span>Tested specimen</span><span class="k-sim">Simulation</span></p><svg id="f3d-chart" role="img" aria-label="Force against pull distance for the tested specimen and the simulation"></svg></div>
+      <p class="v3d-note">Specimen 11: 6,120 solid elements, 11,495 nodes. The solve models half of the symmetric specimen; the other half is its mirror image. The model shows the surface of the mesh at 61 moments of the solve. Stress is von Mises, on one scale for both materials.</p>
+    </section>
+  </div>
 
-    </section><!-- /Portfolio Details Section -->
+  <div class="p-body rv"><h2><span class="no mono">03</span>The parametric model</h2><div class="txt">
+    <h3>From an idealised drawing to something solvable</h3>
+    <p>I turned the idealised bistable-beam geometry into an FEA-ready SolidWorks part driven by its dimensions, so every specimen variant could be built and solved on the same basis. The mesh and boundary conditions are set up in Ansys Mechanical and written out as an LS-DYNA input deck.</p>
+    <h3>Measured the way the rig measures</h3>
+    <p>The reaction force is taken from the model at the constrained face, the same quantity the test rig records, so the two curves can be laid over each other directly.</p>
+  </div></div>
+  <div class="p-wide figs">
+    <figure class="rv " data-zoom><div class="frame pad"><img src="img/facade-parametric.jpg" alt="The idealised geometry on the left and the parametric finite element geometry on the right" loading="lazy" decoding="async"></div><figcaption>Idealised geometry to parametric FE model.</figcaption></figure>
+    <figure class="rv " data-zoom><div class="frame "><img src="img/facade-mesh.jpg" alt="The hexahedral mesh of the specimen part way through the pull, colored by stress" loading="lazy" decoding="async"></div><figcaption>The solid mesh part way through the pull.</figcaption></figure>
+  </div>
 
-  </main>
+  <div class="p-body rv"><h2><span class="no mono">04</span>Checked against 13 tested specimens</h2><div class="txt">
+    <h3>One specimen at a time</h3>
+    <p>Thirteen specimens were printed and tested, each changing one or two dimensions from a baseline. Every one was modeled and solved with the same set-up and compared with its own test curve. Specimen 9 was not tested, so the numbering skips it.</p>
+    <h3>What was done to the simulated force</h3>
+    <p>An explicit solve gives a noisy force signal, so it is low-pass filtered before it is laid over the test. The comparison is about the shape of the curve: where the force peaks and where it drops as the beams snap.</p>
+    <h3>Where it falls short</h3>
+    <p>The simulation snaps early. In the 12 specimens where both curves drop, the simulated snap comes about 3 mm of pull sooner on a typical specimen, from under 1 mm (specimen 14) to about 9 mm (specimen 7). In specimen 6 the simulated force only dips instead of dropping.</p>
+  </div></div>
+  <div class="p-wide"><div class="chart rv" id="spec"><div class="chart-head"><h3>Test against simulation, specimen by specimen</h3><p>Force against pull distance. Pick a specimen number.</p></div>
+    <div class="spec-tabs" id="spec-tabs" role="group" aria-label="Specimen"></div>
+    <div class="spec-grid"><div><p class="f3d-key"><span>Tested specimen</span><span class="k-sim">Simulation, filtered</span></p><svg id="spec-chart" role="img"></svg></div>
+    <div><dl class="spec-params" id="spec-params"></dl><p class="spec-note" id="spec-note"></p></div></div>
+  </div></div>
 
-  <footer id="footer" class="footer accent-background">
+  <div class="p-body rv"><h2><span class="no mono">05</span>From one model to a pipeline</h2><div class="txt">
+    <h3>A table of dimensions in, solved results out</h3>
+    <p>Setting up each geometry by hand does not scale, so I chained the tools together. Each column of a spreadsheet is one geometry. One command rebuilds the part, meshes it, solves it and plots the result, for as many columns as the table has, and can pick up again from any step.</p>
+    <p>Zihan Li, the PhD researcher on the project, then used the workflow to run 70+ geometries.</p>
+  </div></div>
+  <div class="p-wide"><ol class="pipe rv">
+    <li><b>Table</b><span>One column of dimensions per geometry.</span></li>
+    <li><b>SolidWorks</b><span>Rebuilds the part at those dimensions and exports it.</span></li>
+    <li><b>Ansys</b><span>Meshes it and writes the LS-DYNA input deck.</span></li>
+    <li><b>LS-DYNA</b><span>Queues and runs the solves.</span></li>
+    <li><b>MATLAB</b><span>Reads the results, filters the force and plots it.</span></li>
+  </ol></div>
 
-    <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Aleksandr</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://www.linkedin.com/in/amnats"><i class="bi bi-linkedin"></i></a>
-        <a href="mailto:a.mnatsakanyan@ufl.edu"><i class="bi bi-envelope"></i></a>
-      </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-      </div>
-    </div>
-
-  </footer>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="js/bootstrap.bundle.min.js"></script>
-  <script src="js/validate.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/typed.umd.js"></script>
-  <script src="js/noframework.waypoints.js"></script>
-  <script src="js/purecounter_vanilla.js"></script>
-  <script src="js/glightbox.min.js"></script>
-  <script src="js/imagesloaded.pkgd.min.js"></script>
-  <script src="js/isotope.pkgd.min.js"></script>
-  <script src="js/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="js/main.js"></script>
-
-
-
-
-</body></html>
+  <div class="p-body rv"><h2><span class="no mono">06</span>Where it stands</h2><div class="txt">
+    <p>The team has a consistent way to model a new geometry and compare it with a test, and a pipeline that runs a whole table of geometries without hand set-up, in support of reconfigurable façade systems that need little energy to actuate.</p>
+    <div class="metrics"><div><b>13</b><span>tested specimens modeled and compared</span></div><div><b>70+</b><span>geometries a collaborator ran on the workflow</span></div><div><b>6</b><span>geometry parameters driving the model</span></div></div>
+  </div></div>
+  <div class="next"><span class="mono muted">Questions about this project? <a href="index.html#contact">Get in touch</a></span><a href="index.html#work">← Home</a></div>
+</div></main>
+<footer class="footer dark"><div class="wrap">
+  <span>&copy; 2026 Aleksandr Mnatsakanyan</span>
+  <span>Gainesville, FL &middot; <a href="https://www.linkedin.com/in/amnats/">LinkedIn</a></span>
+</div></footer>
+<script src="js/site.js"></script>
+<script src="js/facade-data.js"></script>
+<script src="js/facade-page.js"></script>
+</body>
+</html>

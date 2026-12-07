@@ -1,246 +1,262 @@
-<!DOCTYPE html><html lang="en"><head>
-  <!-- Google tag (gtag.js) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js), kept from the current site -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GN4LY8Q58X"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-GN4LY8Q58X');
-</script>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Rear Wing</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
-
-  <!-- Favicons -->
-  <link href="images/Logo.png" rel="icon">
-  <link href="images/Logo.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="css/bootstrap.min.css" rel="stylesheet">
-  <link href="css/bootstrap-icons.css" rel="stylesheet">
-  <link href="css/aos.css" rel="stylesheet">
-  <link href="css/glightbox.min.css" rel="stylesheet">
-  <link href="css/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: DevFolio
-  * Template URL: https://bootstrapmade.com/devfolio-bootstrap-portfolio-html-template/
-  * Updated: Aug 07 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GN4LY8Q58X');</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FSAE rear wing · Aleksandr Mnatsakanyan</title>
+<meta name="description" content="A rule change put the driver&#x27;s headrest right in the rear wing&#x27;s airflow. I answered with a curved three-element wing that routes air around it: 14% lighter than last year&#x27;s wing, 8% more aerodynamically efficient, and built in-house.">
+<meta name="author" content="Aleksandr Mnatsakanyan">
+<meta property="og:title" content="FSAE rear wing · Aleksandr Mnatsakanyan">
+<meta property="og:description" content="A rule change put the driver&#x27;s headrest right in the rear wing&#x27;s airflow. I answered with a curved three-element wing that routes air around it: 14% lighter than last year&#x27;s wing, 8% more aerodynamically efficient, and built in-house.">
+<meta property="og:image" content="https://amnats.me/img/wing-hero.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* wing page only */
+.wg-d .frame.pad,.wg-one .frame.pad{padding:clamp(10px,2vw,22px)}
+.wg-d svg,.wg-one svg,.wg-chart svg{width:100%;height:auto;display:block}
+.wg-d figure,.wg-one figure{cursor:default}
+.figs.wg-one{grid-template-columns:minmax(0,1fr)}
+.figs.wg-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.wg-three .frame{aspect-ratio:3/4}
+.wg-three .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (max-width:860px){.figs.wg-three{grid-template-columns:1fr}}
+.wg-one .frame{max-height:78vh}
+.wg-one .frame.pad svg{max-width:820px;margin:0 auto}
+.wg-cfd .frame{aspect-ratio:3/2}
+.wg-cfd .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wg-one .frame img{object-fit:cover;max-height:78vh}
+.wg-split{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.wg-chart{margin-top:14px}
+.wg-chart .ax{font:500 11px "JetBrains Mono",ui-monospace,monospace;fill:#5e6673}
+.v3d-read{flex-wrap:wrap;gap:4px 18px;right:120px}
+.v3d-read span:not(:first-child){display:none}
+.v3d-slider label{min-width:0}
+.v3d-ctrl .v3d-slider{flex:1 1 380px}
+.v3d-slider input{min-width:140px}
+#v3d-cutmm{display:inline-block;min-width:8.6em;font-variant-numeric:tabular-nums}
+.v3d-btns{flex:1 1 100%}
+@media (max-width:860px){.wg-split{grid-template-columns:1fr}.wg-split figure{max-width:none}}
+.wg-key{display:flex;gap:6px 16px;align-items:center;font-size:13px;color:#4a515b;margin:6px 0 0}.wg-key span{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:-10px}
+</style>
 </head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="">Aleksandr Mnatsakanyan</a>
+  <nav aria-label="Main"><ul>
+    <li class="hide-sm"><a href="index.html#work">Work</a></li>
+    <li class="hide-sm"><a href="index.html#experience">Experience</a></li>
+    <li class="hide-sm"><a href="index.html#about">About</a></li>
+    <li><a class="cta" href="index.html#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
 
-<body class="portfolio-details-page">
+<main id="main"><div class="wrap">
+  <section class="p-hero">
+    <a class="crumb mono" href="index.html#work">← All work</a>
+    <h1 class="rv">A curved rear wing for Formula SAE</h1>
+    <p class="outcome rv">A rule change put the driver&#x27;s headrest right in the rear wing&#x27;s airflow. I answered with a curved three-element wing that routes air around it: 14% lighter than last year&#x27;s wing, 8% more aerodynamically efficient, and built in-house.</p>
+    <dl class="facts rv"><div><dt class='mono'>Team</dt><dd>Gator Motorsports FSAE, UF</dd></div><div><dt class='mono'>Wing project</dt><dd>Jun 2023 – May 2024</dd></div><div><dt class='mono'>Team member</dt><dd>Aerodynamics sub-team, Aug 2022 – Sep 2024</dd></div><div><dt class='mono'>Scope</dt><dd>Design, CFD, DRS, tooling, layup</dd></div></dl>
+  </section>
+  <div class="p-cover rv"><img src="img/wing-hero.jpg" alt="Render of the curved three-element carbon rear wing, seen from the front with the drag reduction linkage in orange" width="2400" height="1500"></div>
 
-  <header id="header" class="header d-flex align-items-center sticky-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+  <div class="p-body rv"><h2><span class="no mono">01</span>The problem</h2><div class="txt">
+    <h3>A headrest in the airflow</h3>
+    <p>New rules moved the driver&#x27;s headrest into the rear wing&#x27;s airflow. The helmet and headrest now sit directly ahead of the middle of the wing, so the center of a straight wing works in their wake while the tips see clean air.</p>
+    <p>The wing still had to balance the front wing&#x27;s downforce and avoid flow separation across the car&#x27;s speed range.</p>
+  </div></div>
+  <div class="p-wide figs wg-d">
+    <figure class="rv pad"><div class="frame pad"><svg viewBox="0 0 1023 806" role="img" aria-labelledby="t1"><title id="t1">Side view of the rear of the car: the helmet and headrest sit directly ahead of the middle of the rear wing</title>
+<line x1="0" y1="799.8" x2="1023" y2="799.8" stroke="#c9ced6" stroke-width="1.5"/>
+<path d="M918.1,711.5 L882.1,732.2 L843.9,745.8 L775.3,744.0 L775.2,452.1 L395.1,452.1 L394.8,501.3 L312.2,540.7 L353.9,466.7 L348.3,463.2 L330.2,403.0 L282.8,403.1 L274.7,430.2 L200.5,558.3 L14.2,533.7 L-6.1,530.1 L-28.1,524.1 L-54.7,514.0 L-56.8,421.3 L-164.4,422.5 L-248.2,426.2 L-323.6,431.7 L-397.9,439.0 L-471.9,448.3 L-534.4,457.7 L-634.7,475.3 L-726.8,492.5 L-749.0,500.4 L-767.3,514.2 L-774.9,523.4 L-781.2,534.1 L-787.9,555.7 L-788.5,572.7 L-784.8,590.9 L-776.7,607.7 L-765.4,621.5 L-596.6,748.7 L-164.5,748.7 L-155.6,763.4 L-144.1,774.1 L-129.4,781.5 L-113.2,784.3 L918.0,784.2 L918.1,711.5Z M7.5,778.9 L7.3,780.1 L-72.9,779.5 L-87.0,774.4 L-93.4,770.1 L-103.2,758.6 L-107.2,749.2 L-80.4,748.8 L7.5,778.9Z " fill="#e3e6ea" fill-rule="evenodd"/>
+<path d="M-148.5,656.7 L-152.0,639.8 L-157.7,623.7 L-165.6,608.4 L-175.5,594.4 L-194.8,575.6 L-215.2,562.1 L-231.0,555.2 L-247.5,550.6 L-264.6,548.3 L-281.8,548.3 L-298.8,550.6 L-315.3,555.2 L-331.1,562.1 L-351.5,575.6 L-370.8,594.4 L-380.7,608.4 L-386.3,619.3 L-394.3,639.9 L-397.8,656.7 L-399.0,673.8 L-397.8,691.0 L-394.3,707.8 L-388.6,724.0 L-380.7,739.2 L-370.8,753.2 L-351.5,772.0 L-331.1,785.6 L-315.3,792.4 L-298.8,797.0 L-281.8,799.4 L-264.6,799.4 L-247.5,797.0 L-231.0,792.4 L-215.3,785.6 L-194.8,772.0 L-175.5,753.2 L-165.6,739.2 L-160.0,728.3 L-152.0,707.8 L-148.5,690.9 L-147.3,673.8 L-148.5,656.7Z M-296.3,666.4 L-296.2,681.2 L-340.0,694.9 L-343.3,673.8 L-342.4,662.8 L-339.7,652.5 L-296.3,666.4Z M-287.3,693.5 L-273.3,698.1 L-273.5,743.7 L-284.1,743.1 L-294.8,740.5 L-313.8,730.9 L-287.3,693.5Z M-273.3,649.6 L-287.3,654.2 L-313.8,616.8 L-294.8,607.1 L-284.1,604.6 L-273.5,603.9 L-273.3,649.6Z M-250.1,666.2 L-258.8,654.3 L-231.5,617.5 L-216.4,632.6 L-210.7,642.0 L-206.8,651.9 L-250.1,666.2Z M-223.5,723.4 L-232.2,730.0 L-258.8,693.4 L-250.6,681.5 L-206.8,695.6 L-210.7,705.7 L-223.5,723.4Z M812.0,656.7 L808.5,639.8 L802.8,623.7 L794.9,608.4 L785.0,594.4 L765.7,575.6 L745.2,562.1 L729.5,555.2 L712.9,550.6 L695.9,548.3 L678.7,548.3 L661.7,550.6 L645.2,555.2 L629.4,562.1 L609.0,575.6 L589.7,594.4 L579.8,608.4 L574.1,619.3 L566.1,639.9 L562.6,656.7 L561.5,673.8 L562.6,691.0 L566.1,707.8 L571.9,724.0 L579.8,739.2 L589.7,753.2 L609.0,772.0 L629.4,785.6 L645.2,792.4 L661.7,797.0 L678.7,799.4 L695.9,799.4 L712.9,797.0 L729.5,792.4 L745.2,785.6 L765.7,772.0 L785.0,753.2 L794.9,739.2 L800.5,728.3 L808.5,707.8 L812.0,690.9 L813.2,673.8 L812.0,656.7Z M664.2,666.4 L664.3,681.2 L620.5,694.9 L617.2,673.8 L618.1,662.8 L620.7,652.5 L664.2,666.4Z M673.2,693.5 L687.2,698.1 L687.0,743.7 L676.4,743.1 L665.7,740.5 L646.7,730.9 L673.2,693.5Z M687.2,649.6 L673.2,654.2 L646.7,616.8 L665.7,607.1 L676.4,604.6 L687.0,603.9 L687.2,649.6Z M753.7,651.4 L710.2,666.2 L701.6,654.6 L728.7,617.5 L736.9,624.2 L744.0,632.6 L753.7,651.4Z M736.9,723.4 L728.3,730.0 L701.7,693.4 L709.9,681.5 L753.6,695.6 L749.8,705.7 L736.9,723.4Z " fill="#cfd4db" fill-rule="evenodd"/>
+<path d="M563.4,412.9 L534.2,412.4 L533.4,406.6 L410.1,116.2 L416.0,73.1 L414.8,69.1 L411.8,66.3 L405.0,65.9 L401.7,68.4 L400.1,72.2 L303.8,758.6 L319.5,760.6 L405.7,148.6 L533.1,446.9 L533.2,452.4 L563.3,452.3 L563.4,412.9Z " fill="#aab1bb" fill-rule="evenodd"/>
+<path d="M960.8,63.2 L680.0,87.7 L616.8,95.0 L568.5,103.6 L520.9,115.5 L488.2,127.5 L466.6,139.9 L459.1,147.7 L456.5,155.7 L457.0,239.3 L460.5,291.7 L465.2,329.3 L474.8,375.9 L485.0,406.1 L495.4,424.6 L502.9,432.1 L512.4,435.4 L959.5,434.7 L960.8,432.1 L960.8,63.2Z " fill="#ffffff" fill-opacity=".55" stroke="#5e6673" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M411.2,312.0 L409.4,294.5 L405.5,281.5 L398.0,270.0 L377.6,254.8 L353.5,243.7 L325.3,236.8 L294.6,235.9 L271.5,240.2 L247.6,251.5 L234.3,263.9 L222.8,280.9 L211.4,309.4 L204.9,336.0 L202.5,354.6 L202.5,368.3 L201.0,370.5 L201.5,386.5 L205.5,414.1 L213.0,435.3 L217.9,441.6 L222.5,444.7 L390.1,379.0 L398.3,370.6 L406.5,353.5 L410.2,335.8 L411.2,312.0Z " fill="#8b929d"/>
+<path d="M545.1,413.0 L545.1,249.6 L523.1,244.6 L435.2,244.6 L429.6,246.1 L425.5,250.2 L424.0,255.8 L424.0,418.0 L523.1,418.0 L534.2,416.4 L545.1,413.0Z " fill="#e2522b" fill-opacity=".85"/>
+<path d="M861.0,211.3 L860.9,211.4 L860.8,211.6 L859.6,214.2 L859.2,214.9 L858.9,215.5 L858.3,216.7 L857.9,217.4 L857.6,217.9 L857.3,218.3 L856.5,219.3 L855.4,220.8 L855.1,221.1 L854.9,221.3 L854.5,221.8 L852.4,224.0 L851.2,225.0 L848.3,227.8 L845.6,230.1 L844.8,230.8 L843.9,231.5 L840.0,234.6 L837.3,236.7 L834.4,238.8 L828.2,243.2 L826.8,244.2 L823.6,246.3 L817.3,250.5 L816.4,251.0 L815.4,251.6 L812.1,253.6 L805.5,257.6 L805.3,257.8 L804.6,258.1 L801.1,260.1 L800.1,260.6 L794.7,263.7 L793.9,264.1 L792.7,264.8 L781.6,270.5 L777.9,272.3 L775.3,273.6 L770.1,275.9 L766.6,277.6 L760.6,280.2 L756.7,282.0 L751.2,284.2 L748.0,285.6 L743.8,287.2 L740.8,288.5 L740.0,288.8 L735.9,290.3 L731.9,291.8 L730.4,292.4 L727.5,293.3 L725.9,293.9 L722.3,295.2 L718.3,296.5 L716.8,297.0 L712.9,298.2 L709.2,299.4 L704.8,300.7 L703.6,301.0 L694.9,303.4 L694.0,303.6 L693.0,303.9 L688.7,304.8 L682.3,306.3 L674.7,307.7 L669.3,308.8 L663.3,309.7 L662.8,309.8 L661.4,310.0 L661.1,310.1 L660.0,310.2 L653.7,311.0 L653.4,311.1 L648.5,311.5 L641.3,312.1 L635.0,312.4 L634.6,312.5 L633.9,312.5 L628.7,312.6 L626.7,312.5 L621.6,312.4 L621.4,312.4 L621.2,312.4 L620.6,312.4 L615.9,312.1 L612.7,311.9 L607.5,311.3 L607.5,311.3 L607.4,311.3 L606.0,311.1 L600.0,310.1 L595.6,309.1 L592.7,308.5 L592.3,308.4 L592.2,308.3 L591.8,308.2 L586.9,306.8 L583.6,305.7 L581.1,304.7 L580.8,304.6 L580.3,304.4 L577.4,303.2 L576.8,302.9 L575.7,302.4 L572.5,300.8 L572.5,300.8 L571.9,300.4 L571.9,300.4 L568.7,298.6 L568.5,298.5 L568.3,298.3 L565.5,296.4 L563.1,294.7 L562.5,294.2 L561.1,292.9 L558.7,290.7 L557.5,289.5 L556.4,288.3 L556.0,287.8 L555.4,287.0 L554.7,286.0 L554.0,284.9 L553.5,284.1 L553.1,283.5 L552.4,282.1 L552.2,281.6 L551.9,281.2 L551.8,280.9 L551.8,280.8 L551.7,280.6 L551.7,280.5 L551.6,279.9 L551.1,277.8 L551.1,277.7 L551.1,276.6 L551.3,275.9 L551.5,275.3 L551.5,275.3 L551.5,275.2 L551.6,275.0 L552.2,274.2 L552.7,273.9 L552.9,273.8 L553.6,273.6 L554.3,273.3 L554.4,273.3 L554.6,273.3 L557.6,272.5 L563.3,271.5 L563.8,271.4 L564.1,271.4 L568.8,271.0 L570.6,270.8 L574.9,270.7 L576.8,270.7 L577.7,270.7 L581.9,270.7 L586.7,270.8 L593.9,271.2 L594.5,271.2 L595.4,271.3 L597.5,271.5 L598.0,271.5 L598.5,271.6 L599.1,271.6 L599.6,271.7 L600.1,271.7 L622.5,273.7 L624.1,273.8 L625.6,274.0 L627.2,274.1 L628.8,274.3 L630.3,274.4 L631.9,274.6 L633.4,274.7 L637.2,274.9 L640.3,275.2 L643.4,275.4 L647.4,275.6 L650.5,275.8 L653.7,275.9 L659.3,276.0 L662.5,276.1 L664.8,276.2 L667.2,276.2 L671.1,276.2 L674.2,276.2 L677.3,276.1 L681.8,276.0 L684.9,276.0 L688.1,275.8 L691.1,275.7 L694.2,275.5 L695.8,275.4 L700.3,275.1 L701.9,275.0 L703.4,274.9 L706.5,274.7 L710.7,274.3 L713.8,274.0 L724.6,272.7 L727.6,272.2 L729.8,272.0 L736.5,270.9 L737.0,270.8 L741.9,270.0 L745.7,269.3 L746.8,269.1 L750.6,268.3 L755.3,267.3 L759.3,266.3 L759.9,266.2 L760.4,266.1 L761.2,265.9 L765.2,264.8 L768.5,264.0 L772.3,262.9 L773.4,262.6 L774.4,262.3 L778.2,261.1 L781.4,260.1 L782.2,259.9 L782.7,259.7 L788.7,257.6 L789.7,257.2 L792.0,256.3 L795.5,254.9 L796.5,254.5 L800.0,252.9 L802.9,251.6 L807.6,249.4 L808.6,248.9 L809.6,248.4 L814.1,246.0 L814.6,245.8 L815.1,245.6 L819.9,242.9 L820.3,242.7 L821.3,242.2 L826.0,239.4 L826.6,239.0 L827.1,238.7 L834.9,233.7 L835.4,233.4 L835.8,233.1 L836.3,232.8 L839.4,230.7 L845.4,226.5 L848.3,224.3 L851.6,221.6 L851.8,221.5 L851.9,221.4 L852.0,221.3 L855.3,218.0 L856.1,217.2 L856.8,216.5 L857.2,216.0 L860.5,211.9 L860.7,211.6 L860.8,211.4 L860.8,211.4 L861.0,211.3 L861.0,211.3 L861.0,211.3Z " fill="#fff" stroke="#0d1117" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M574.1,261.2 L573.8,261.0 L570.6,259.5 L570.1,259.2 L569.6,258.9 L567.1,257.5 L566.5,257.1 L565.9,256.8 L565.3,256.4 L564.6,255.9 L563.5,255.2 L562.9,254.8 L562.2,254.3 L561.6,253.8 L560.6,253.0 L560.0,252.5 L559.6,252.2 L558.3,251.0 L558.0,250.7 L557.7,250.4 L556.4,249.0 L556.1,248.7 L554.4,246.5 L554.4,246.5 L554.4,246.5 L554.4,246.4 L554.1,246.0 L552.7,243.7 L552.6,243.5 L552.3,242.9 L551.7,241.3 L551.5,240.7 L551.5,240.5 L551.1,238.6 L551.1,237.3 L551.1,236.5 L551.1,236.1 L551.2,236.0 L551.6,235.0 L551.6,234.9 L551.7,234.9 L552.5,234.1 L552.8,234.0 L552.9,234.0 L553.7,233.7 L554.6,233.5 L554.7,233.4 L555.0,233.4 L555.1,233.4 L557.4,233.0 L557.5,233.0 L559.8,232.8 L560.0,232.8 L562.4,232.6 L564.8,232.5 L567.2,232.4 L567.3,232.4 L569.8,232.4 L572.2,232.4 L574.7,232.4 L574.8,232.4 L577.3,232.4 L577.3,232.4 L577.4,232.4 L581.1,232.4 L584.8,232.5 L584.8,232.5 L584.8,232.5 L589.8,232.7 L594.7,233.0 L594.8,233.0 L594.8,233.0 L599.7,233.3 L599.8,233.3 L602.2,233.5 L602.2,233.5 L604.7,233.7 L607.2,233.9 L607.2,233.9 L607.2,234.0 L609.7,234.2 L609.7,234.2 L612.1,234.4 L612.2,234.4 L614.6,234.7 L614.6,234.7 L617.1,234.9 L617.1,234.9 L619.6,235.2 L619.6,235.2 L622.0,235.4 L622.1,235.4 L624.5,235.7 L627.0,235.9 L627.0,235.9 L627.0,235.9 L629.5,236.2 L629.5,236.2 L632.0,236.4 L632.0,236.4 L634.4,236.7 L634.5,236.7 L639.4,237.1 L644.3,237.6 L644.4,237.6 L649.3,238.0 L649.3,238.0 L649.4,238.0 L654.3,238.4 L654.3,238.4 L659.3,238.8 L659.3,238.8 L663.0,239.0 L666.7,239.3 L666.7,239.3 L666.8,239.3 L671.7,239.6 L676.6,239.9 L676.7,239.9 L676.7,239.9 L681.6,240.1 L681.7,240.1 L686.6,240.3 L686.7,240.3 L691.6,240.5 L694.1,240.6 L694.1,240.6 L694.1,240.6 L696.6,240.6 L699.1,240.7 L699.1,240.7 L704.0,240.8 L704.1,240.8 L704.1,240.8 L709.0,240.8 L709.1,240.8 L712.8,240.8 L716.5,240.8 L716.5,240.8 L716.5,240.8 L719.0,240.8 L719.0,240.8 L721.5,240.8 L721.5,240.8 L724.0,240.7 L724.0,240.7 L729.0,240.6 L729.0,240.6 L733.9,240.5 L734.0,240.5 L738.9,240.3 L739.0,240.3 L742.7,240.1 L742.7,240.1 L745.1,239.9 L747.6,239.8 L747.6,239.8 L747.7,239.8 L751.4,239.6 L751.4,239.6 L753.8,239.4 L758.8,239.0 L758.8,239.0 L758.9,239.0 L763.8,238.5 L763.8,238.5 L768.7,238.1 L772.4,237.6 L772.4,237.6 L774.9,237.4 L774.9,237.4 L775.0,237.4 L778.6,236.9 L778.7,236.9 L783.6,236.2 L788.5,235.5 L788.5,235.5 L788.5,235.5 L793.4,234.7 L793.5,234.7 L798.3,233.9 L798.4,233.9 L803.2,232.9 L803.3,232.9 L808.1,231.9 L808.1,231.9 L810.5,231.4 L810.6,231.4 L813.0,230.8 L813.0,230.8 L815.4,230.3 L815.4,230.3 L820.2,229.1 L820.3,229.1 L823.8,228.1 L823.9,228.1 L826.2,227.4 L828.6,226.7 L828.6,226.7 L828.6,226.7 L831.0,226.0 L833.4,225.2 L833.4,225.2 L833.4,225.2 L835.7,224.4 L835.8,224.4 L838.1,223.6 L840.4,222.7 L840.4,222.7 L840.4,222.7 L842.7,221.8 L842.7,221.8 L845.0,220.8 L845.0,220.8 L847.3,219.8 L847.3,219.8 L849.6,218.7 L849.6,218.7 L851.7,217.5 L853.9,216.3 L853.9,216.3 L853.9,216.3 L856.0,214.9 L856.0,214.9 L858.1,213.5 L858.1,213.5 L859.8,212.3 L859.9,212.1 L860.1,212.0 L860.7,211.5 L860.8,211.4 L861.0,211.3 L860.8,211.5 L860.7,211.6 L860.3,211.9 L860.0,212.3 L859.6,212.7 L859.0,213.4 L858.9,213.5 L858.4,214.0 L855.9,216.5 L855.8,216.7 L855.5,216.8 L855.3,217.0 L852.8,218.9 L852.5,219.1 L852.3,219.3 L849.1,221.2 L848.2,221.7 L847.4,222.1 L846.5,222.6 L845.7,223.0 L839.9,225.7 L838.5,226.4 L831.9,229.1 L827.3,231.0 L825.8,231.5 L825.1,231.8 L823.4,232.5 L822.6,232.7 L820.9,233.3 L820.2,233.6 L818.5,234.2 L817.7,234.5 L816.0,235.1 L815.3,235.3 L813.4,236.0 L812.6,236.2 L811.1,236.7 L810.3,237.0 L808.6,237.6 L807.9,237.8 L806.2,238.4 L805.4,238.6 L803.7,239.2 L802.9,239.4 L801.2,239.9 L800.4,240.2 L798.7,240.7 L797.9,240.9 L796.0,241.5 L795.3,241.8 L793.7,242.2 L793.0,242.4 L791.2,243.0 L790.5,243.2 L788.4,243.8 L787.2,244.1 L784.2,245.0 L782.7,245.4 L779.2,246.4 L777.7,246.8 L774.3,247.7 L773.1,248.0 L771.2,248.5 L770.4,248.7 L768.3,249.3 L767.1,249.6 L764.1,250.4 L756.3,252.3 L754.2,252.8 L752.5,253.2 L750.5,253.7 L748.9,254.1 L747.4,254.4 L745.4,254.9 L743.9,255.2 L742.3,255.6 L740.6,256.0 L739.2,256.3 L738.0,256.6 L731.8,258.0 L731.6,258.0 L731.4,258.1 L731.1,258.1 L727.6,258.9 L727.3,258.9 L723.0,259.9 L722.6,259.9 L717.7,261.0 L717.3,261.1 L712.6,262.0 L712.2,262.1 L707.5,263.1 L707.1,263.1 L702.4,264.1 L702.0,264.1 L697.5,265.0 L697.1,265.1 L692.4,266.0 L692.0,266.0 L687.2,266.9 L686.9,267.0 L682.3,267.7 L681.9,267.8 L678.3,268.4 L678.1,268.4 L675.2,268.9 L674.9,268.9 L671.4,269.5 L671.1,269.5 L667.0,270.1 L666.7,270.1 L663.9,270.5 L663.7,270.6 L661.0,270.9 L660.7,270.9 L658.0,271.2 L651.9,271.9 L649.6,272.1 L646.4,272.4 L643.6,272.6 L637.6,272.9 L636.3,272.9 L634.9,272.9 L633.3,273.0 L631.7,273.0 L629.3,272.9 L627.5,272.9 L623.9,272.7 L623.4,272.7 L622.2,272.6 L618.4,272.4 L618.1,272.3 L616.9,272.2 L614.4,272.0 L612.7,271.7 L607.8,271.1 L607.6,271.0 L607.3,271.0 L602.7,270.1 L602.2,270.1 L601.8,270.0 L601.4,269.9 L598.8,269.3 L596.3,268.8 L594.1,268.2 L593.6,268.1 L590.3,267.2 L589.0,266.8 L583.6,265.0 L582.4,264.6 L580.8,264.0 L579.2,263.3 L577.9,262.8 L576.6,262.3 L575.4,261.7 L574.1,261.2Z " fill="#0d1117"/>
+<path d="M925.0,114.5 L916.0,128.2 L908.0,138.9 L899.0,149.7 L891.1,158.4 L881.1,168.3 L870.6,177.5 L862.8,183.4 L847.4,194.3 L843.0,197.8 L840.7,200.1 L839.3,202.0 L838.9,203.4 L839.6,204.4 L841.0,205.4 L843.0,206.0 L845.4,206.2 L847.8,206.1 L853.7,204.9 L860.3,202.5 L867.1,198.9 L874.0,194.4 L880.5,189.2 L886.6,183.2 L891.9,177.3 L896.8,170.7 L902.3,162.3 L907.8,152.8 L914.6,140.1 L920.3,128.2 L922.9,121.8 L925.0,114.5Z " fill="#0d1117"/>
+<path d="M938.5,69.5 L938.3,66.0 L935.9,65.5 L935.7,66.9 L937.6,67.2 L937.8,67.6 L936.4,73.3 L933.9,81.1 L930.7,88.9 L928.2,93.8 L926.0,97.7 L918.7,108.8 L918.0,110.7 L918.1,111.2 L918.4,111.5 L919.7,111.7 L921.5,111.2 L923.5,110.1 L925.5,108.4 L929.5,103.9 L932.7,98.4 L934.8,93.1 L936.4,86.8 L937.8,77.6 L938.5,69.5Z " fill="#0d1117"/>
+<line x1="25" y1="174" x2="161" y2="174" stroke="#5e6673" stroke-width="1.5"/><path d="M161,174 l-9,-5 v10z" fill="#5e6673"/>
+<line x1="25" y1="254" x2="161" y2="254" stroke="#5e6673" stroke-width="1.5"/><path d="M161,254 l-9,-5 v10z" fill="#5e6673"/>
+<line x1="25" y1="335" x2="161" y2="335" stroke="#5e6673" stroke-width="1.5"/><path d="M161,335 l-9,-5 v10z" fill="#5e6673"/>
+<text x="16" y="143" text-anchor="start" style="font-family:Inter,system-ui,sans-serif;font-size:19px;fill:#5e6673;font-weight:600">AIRFLOW</text>
+<line x1="394" y1="486" x2="484" y2="366" stroke="#e2522b" stroke-opacity=".5" stroke-width="1"/><circle cx="484" cy="366" r="2.5" fill="#e2522b"/>
+<text x="390" y="516" text-anchor="middle" style="font-family:Inter,system-ui,sans-serif;font-size:23px;fill:#e2522b;font-weight:600">Headrest</text>
+<line x1="268" y1="172" x2="298" y2="252" stroke="#0d1117" stroke-opacity=".5" stroke-width="1"/><circle cx="298" cy="252" r="2.5" fill="#0d1117"/>
+<text x="268" y="162" text-anchor="middle" style="font-family:Inter,system-ui,sans-serif;font-size:23px;fill:#0d1117;font-weight:500">Helmet</text>
+<line x1="486" y1="28" x2="446" y2="70" stroke="#0d1117" stroke-opacity=".5" stroke-width="1"/><circle cx="446" cy="70" r="2.5" fill="#0d1117"/>
+<text x="490" y="22" text-anchor="start" style="font-family:Inter,system-ui,sans-serif;font-size:23px;fill:#0d1117;font-weight:500">Main hoop</text>
+<line x1="742" y1="469" x2="732" y2="247" stroke="#0d1117" stroke-opacity=".5" stroke-width="1"/><circle cx="732" cy="247" r="2.5" fill="#0d1117"/>
+<text x="742" y="497" text-anchor="middle" style="font-family:Inter,system-ui,sans-serif;font-size:23px;fill:#0d1117;font-weight:600">Main element, centerline</text>
+<line x1="635" y1="574" x2="645" y2="288" stroke="#5e6673" stroke-opacity=".5" stroke-width="1"/><circle cx="645" cy="288" r="2.5" fill="#5e6673"/>
+<text x="635" y="602" text-anchor="middle" style="font-family:Inter,system-ui,sans-serif;font-size:22px;fill:#5e6673;font-weight:500">at the tips (dashed)</text>
+<text x="952" y="326" text-anchor="end" style="font-family:Inter,system-ui,sans-serif;font-size:20px;fill:#5e6673;font-weight:500">Endplate</text>
+</svg></div><figcaption>From the side, drawn from the full-car CFD model. The main element is shown at the centerline (solid) and at the tips (dashed).</figcaption></figure>
+    <figure class="rv pad"><div class="frame pad"><svg viewBox="0 0 942 806" role="img" aria-labelledby="t2"><title id="t2">The car from behind: the main element arches up in the middle, over the helmet and headrest</title>
+<line x1="0" y1="799.8" x2="942" y2="799.8" stroke="#c9ced6" stroke-width="1.5"/>
+<path d="M38.9,780.3 L171.4,780.1 L171.9,740.6 L250.4,740.5 L250.6,711.2 L268.8,710.5 L261.8,629.5 L260.7,555.4 L283.0,501.3 L326.1,457.4 L336.0,449.2 L346.7,442.9 L375.2,433.6 L384.3,426.9 L394.6,423.6 L441.2,422.3 L447.3,403.0 L494.6,403.0 L500.7,422.6 L541.8,423.2 L552.6,424.9 L562.1,429.6 L567.1,434.2 L593.7,442.9 L604.6,449.3 L614.3,457.4 L657.4,501.3 L679.4,553.8 L679.6,578.9 L756.4,579.3 L756.2,740.1 L770.5,740.7 L770.7,780.0 L903.3,780.1 L903.5,784.2 L39.1,784.3 L38.9,780.3Z M679.6,585.3 L677.3,650.7 L671.5,710.6 L691.8,711.1 L692.2,731.4 L717.9,731.6 L718.3,585.5 L679.6,585.3Z " fill="#e3e6ea" fill-rule="evenodd"/>
+<path d="M777.4,564.1 L778.3,558.7 L781.1,553.9 L787.8,549.2 L793.2,548.2 L892.8,548.2 L900.7,550.4 L906.5,556.2 L908.6,564.1 L908.6,783.5 L906.5,791.5 L900.7,797.3 L892.8,799.4 L793.2,799.4 L785.3,797.3 L779.5,791.5 L777.4,783.5 L777.4,564.1Z M28.3,564.1 L29.2,558.7 L32.0,553.9 L38.7,549.2 L44.1,548.2 L149.2,548.2 L157.1,550.4 L162.9,556.2 L165.0,564.1 L165.0,783.5 L162.9,791.5 L157.1,797.3 L149.2,799.4 L44.1,799.4 L36.2,797.3 L30.4,791.5 L28.3,783.5 L28.3,564.1Z " fill="#cfd4db" fill-rule="evenodd"/>
+<path d="M297.9,759.9 L290.1,607.2 L328.5,172.3 L331.0,157.3 L335.6,142.7 L342.4,128.9 L351.1,116.4 L361.6,105.2 L373.6,95.7 L386.8,88.0 L401.1,82.4 L439.4,70.3 L460.4,65.9 L482.0,65.9 L503.0,70.3 L541.3,82.4 L555.6,88.0 L568.8,95.7 L580.8,105.2 L591.3,116.4 L600.0,128.9 L606.8,142.7 L611.4,157.3 L613.9,172.3 L652.3,607.2 L644.5,760.0 L636.5,760.7 L628.6,759.1 L636.3,607.8 L598.0,173.7 L595.9,160.9 L589.8,145.6 L589.4,412.1 L596.5,412.9 L596.5,452.3 L566.5,452.4 L566.4,412.9 L573.4,412.1 L573.4,120.7 L559.8,108.9 L548.5,102.4 L536.5,97.6 L489.4,83.2 L471.2,81.4 L453.0,83.2 L405.9,97.6 L393.9,102.4 L382.6,108.9 L369.0,120.7 L369.0,412.1 L376.0,412.9 L375.9,452.4 L345.9,452.3 L345.9,412.9 L353.0,412.1 L352.6,145.6 L346.5,160.9 L344.4,173.7 L306.1,607.8 L313.8,759.1 L305.9,760.7 L297.9,759.9Z " fill="#aab1bb" fill-rule="evenodd"/>
+<path d="M387.5,318.1 L388.4,304.6 L392.2,288.8 L400.6,271.9 L410.1,260.2 L421.6,250.4 L434.5,242.8 L448.8,237.5 L459.8,235.6 L482.1,235.6 L502.5,240.6 L520.3,250.4 L531.8,260.3 L546.0,280.0 L552.2,297.9 L554.3,318.1 L552.8,338.4 L546.6,364.9 L535.5,393.7 L528.1,408.7 L517.2,425.8 L506.6,434.6 L496.7,439.6 L475.4,444.6 L462.0,444.1 L449.8,441.4 L440.4,437.5 L428.6,429.6 L420.1,419.5 L413.8,408.7 L399.9,378.1 L391.6,351.7 L389.0,338.4 L387.5,318.1Z " fill="#8b929d"/>
+<path d="M423.8,413.0 L424.5,247.1 L428.9,244.6 L516.0,245.2 L518.6,249.6 L517.9,415.5 L513.5,418.0 L428.9,418.0 L425.4,416.6 L423.8,413.0Z " fill="#e2522b" fill-opacity=".85"/>
+<path d="M766.1,63.1 L769.6,63.2 L769.6,435.4 L766.0,435.2 L766.1,63.1Z M172.9,63.1 L176.4,63.2 L176.3,435.4 L172.8,435.2 L172.9,63.1Z " fill="#0d1117"/>
+<path d="M176.1,111.7 L176.2,65.4 L766.3,65.6 L766.2,111.8 L176.1,111.7Z " fill="#a9afb8"/>
+<path d="M176.1,206.2 L176.2,114.3 L766.3,114.4 L766.2,206.3 L176.1,206.2Z " fill="#6f757e"/>
+<path d="M176.1,211.3 L766.2,211.1 L766.3,317.4 L649.3,292.2 L593.8,282.7 L519.5,274.7 L482.2,273.1 L445.4,273.5 L408.7,275.8 L354.1,281.9 L272.5,296.6 L176.2,317.5 L176.1,211.3Z " fill="#0d1117"/>
+<text x="471" y="244" text-anchor="middle" style="font-family:Inter,system-ui,sans-serif;font-size:20px;fill:#fff;font-weight:500">Main element</text>
+<text x="471" y="166" text-anchor="middle" style="font-family:Inter,system-ui,sans-serif;font-size:20px;fill:#fff;font-weight:500">Second element</text>
+<text x="471" y="94" text-anchor="middle" style="font-family:Inter,system-ui,sans-serif;font-size:20px;fill:#0d1117;font-weight:500">Third element</text>
+<line x1="798" y1="392" x2="508" y2="372" stroke="#e2522b" stroke-opacity=".5" stroke-width="1"/><circle cx="508" cy="372" r="2.5" fill="#e2522b"/>
+<text x="804" y="399" text-anchor="start" style="font-family:Inter,system-ui,sans-serif;font-size:23px;fill:#e2522b;font-weight:600">Headrest</text>
+<line x1="796" y1="468" x2="546" y2="428" stroke="#0d1117" stroke-opacity=".5" stroke-width="1"/><circle cx="546" cy="428" r="2.5" fill="#0d1117"/>
+<text x="802" y="476" text-anchor="start" style="font-family:Inter,system-ui,sans-serif;font-size:23px;fill:#0d1117;font-weight:500">Helmet</text>
+</svg></div><figcaption>From the front. The main element arches up in the middle, over the helmet and headrest.</figcaption></figure>
+  </div>
 
-      <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.png" alt=""> -->
-        <h1 class="sitename">AM</h1>
-      </a>
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="index.html#hero">Home<br></a></li>
-          <li><a href="index.html#resume">Resume</a></li>
-          <li><a href="index.html#projects">Projects</a></li>
-          <li><a href="index.html#contact">Contact</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
-
-    </div>
-  </header>
-
-  <main class="main">
-
-    <!-- Page Title -->
-    <div class="page-title" data-aos="fade">
-      <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">FSAE Rear Wing</h1>
-        <nav class="breadcrumbs">
-          <ol>
-            <li><a href="index.html">Projects</a></li>
-            <li class="current">Rear Wing of a Formula Student Car</li>
-          </ol>
-        </nav>
+  <div class="p-body rv"><h2><span class="no mono">02</span>The shape</h2><div class="txt">
+    <h3>Three elements, one of them curved</h3>
+    <p>A three-element cascading wing modeled in SolidWorks. The main element curves in 3D to route air around the headrest, moving from high-camber airfoils at the tips to lower camber in the center. The two flaps above it keep one section across the span.</p>
+    <p>Drag the model to turn it. The first slider opens the drag reduction system, and the second cuts through the wing from the tip to the centerline so the changing section shows.</p>
+  </div></div>
+  <div class="p-wide">
+    <section class="v3d rv" id="v3d" aria-label="Interactive model of the rear wing">
+      <div class="v3d-stage" id="v3d-stage">
+        <img class="v3d-poster" src="img/wing-3d-poster.jpg" alt="The rear wing with its drag reduction flaps closed" loading="lazy" decoding="async">
+        <canvas id="v3d-canvas" tabindex="0" aria-label="3D model of the rear wing. Drag to rotate, scroll to zoom."></canvas>
+        <div class="v3d-labels" id="v3d-labels" aria-hidden="true"></div>
+        <div class="v3d-read"><span>Flaps <b id="v3d-state">closed</b></span><span>Second <b id="v3d-f2">0.0°</b></span><span>Third <b id="v3d-f3">0.0°</b></span><span>Servo <b id="v3d-sv">0.0°</b></span></div>
+        <div class="v3d-hint">Drag to rotate</div>
+        <div class="v3d-fallback" id="v3d-fallback" hidden>The 3D model needs WebGL, which this browser has turned off.</div>
       </div>
-    </div><!-- End Page Title -->
-
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
-
-      <div class="container" data-aos="fade-up">
-
-        <div class="portfolio-details-slider swiper init-swiper">
-          <script type="application/json" class="swiper-config">
-            {
-              "loop": true,
-              "speed": 600,
-              "autoplay": false,
-              "slidesPerView": "auto",
-              "navigation": {
-                "nextEl": ".swiper-button-next",
-                "prevEl": ".swiper-button-prev"
-              },
-              "pagination": {
-                "el": ".swiper-pagination",
-                "type": "bullets",
-                "clickable": true
-              }
-            }
-          </script>
-          <div class="swiper-wrapper align-items-center">
-
-            <div class="swiper-slide">
-              <img src="images/RW.png" alt="">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="images/Real_2.PNG" alt="">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="images/Closed.png" alt="">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="images/Open.png" alt="">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="images/Pressure.png" alt="">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="images/Streamline.png" alt="">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="images/CNC.png" alt="">
-            </div>
-
-          </div>
-          <div class="swiper-button-prev"></div>
-          <div class="swiper-button-next"></div>
-          <div class="swiper-pagination"></div>
+      <div class="v3d-ctrl">
+        <div class="v3d-slider">
+          <label for="v3d-drs">Open the DRS</label>
+          <input id="v3d-drs" type="range" min="0" max="1000" value="0" step="1" aria-valuetext="Flaps closed">
         </div>
-
-        <div class="row justify-content-between gy-4 mt-4">
-
-          <div class="col-lg-8" data-aos="fade-up">
-            <div class="portfolio-description">
-              <h1>Design</h1>
-              <h2>Problem</h2>
-              <p>
-                New rule changes placed the driver’s headrest in the airflow path, requiring a rear wing redesign that could maintain aerodynamic balance.
-                 The wing also needed to generate sufficient downforce to counteract the front wing while avoiding flow separation across multiple speeds.
-              </p>
-              <h2>Solution</h2>
-              <p>
-                Modeled a three-element cascading rear wing in SolidWorks. Used Star-CCM+ with Design Manager to run CFD analyses and optimize element placement for six design speeds.
-                 Implemented a 3D curved main element to route airflow around the headrest, transitioning from high-camber airfoils at the edges to lower-camber airfoils in the center.
-              </p>
-              <h2>Impact</h2>
-              <p>
-                Created a regulation-compliant, optimized rear wing that maintained efficiency and stability, shifted the center of pressure rearward, and improved overall aerodynamic balance and vehicle performance.
-              </p>
-              <h1>Manufacturing</h1>
-              <h2>Problem</h2>
-              <p>
-                The rear wing’s 3D curvature, designed to clear the driver’s headrest and interact with cleaner airflow, created manufacturing challenges. 
-                A drag-reduction solution(DRS) was also required to balance performance at high speeds.
-              </p>
-              <h2>Solution</h2>
-              <p>
-                Implemented a DRS system to minimize drag when downforce was not needed. Modeled CNC toolpaths in Fusion 360 to machine two halves of a male mold (instead of traditional male + female molds) for the carbon fiber layup.
-                 The mold was suspended for one-piece wrapping, and peel ply was applied during vacuum bagging to replace Mylar.
-              </p>
-              <h2>Impact</h2>
-              <p>
-                Achieved a cost- and time-efficient manufacturing process for the 3D curved rear wing, while maintaining aerodynamic performance and compliance with racing constraints.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-3" data-aos="fade-up" data-aos-delay="100">
-            <div class="portfolio-info">
-              <h3>Project information</h3>
-              <ul>
-                <li><strong>Category</strong> Composite Structures</li>
-                <li><strong>Client</strong> Gator Motorsports FSAE, UF</li>
-                <li><strong>Project duration</strong> June, 2023 - May, 2024</li>
-                <li><strong>Skills used</strong> SolidWorks (CAD), Star-CCM+ (CFD), Fusion 360 (CNC), Matlab (Reverse Kinematics), Design for Manufacturability(CNC, Composites, FDM)</li>
-                <!--<li><strong>Project URL</strong> <a href="#">https://rudolflab.com</a></li>
-                <li><a href="https://rudolflab.com" class="btn-visit align-self-start">Visit Website</a></li>-->
-              </ul>
-            </div>
-          </div>
-
+        <div class="v3d-slider">
+          <label for="v3d-cut">Cut through <span class="muted" id="v3d-cutmm" style="font-weight:400">off</span></label>
+          <input id="v3d-cut" type="range" min="0" max="1000" value="0" step="1">
         </div>
-
+        <div class="v3d-btns">
+          <button type="button" id="v3d-play">Open and close</button>
+          <button type="button" id="v3d-end" aria-pressed="true">Endplates</button>
+          <button type="button" id="v3d-lab" aria-pressed="true">Labels</button>
+          <button type="button" id="v3d-reset">Reset view</button>
+        </div>
       </div>
+      <p class="v3d-note">The wing as modeled with its drag reduction system, shown as a display model. The flaps move through the real linkage from the CAD. The open position shown is illustrative.</p>
+    </section>
+  </div>
+  <div class="p-wide figs wg-one">
+    <figure class="rv pad"><div class="frame pad"><svg viewBox="0 0 925 712" role="img" aria-labelledby="t3"><title id="t3">Sections through the wing at the centerline and near the tip, overlaid</title>
+<path d="M117.8,533.9 L111.0,532.0 L97.8,527.5 L96.1,526.9 L92.1,525.2 L81.6,520.6 L77.3,518.3 L73.1,516.1 L68.3,513.4 L62.6,509.4 L57.9,506.2 L57.3,505.8 L56.5,505.0 L51.4,500.4 L49.1,498.3 L47.6,496.8 L45.9,494.9 L41.1,488.7 L38.5,484.4 L36.9,481.5 L36.0,479.0 L34.6,475.0 L34.6,470.5 L34.7,469.6 L35.4,468.1 L36.4,466.2 L38.0,464.5 L38.1,464.3 L40.1,462.9 L40.1,462.8 L40.4,462.8 L41.8,462.3 L45.4,461.3 L47.8,460.7 L50.2,460.3 L52.4,459.9 L55.4,459.3 L60.0,458.6 L63.3,458.1 L63.8,458.1 L68.9,457.4 L69.5,457.4 L74.6,456.9 L75.1,456.9 L80.3,456.5 L85.4,456.2 L86.0,456.2 L86.5,456.1 L91.7,455.9 L92.5,455.9 L100.2,455.7 L101.1,455.6 L108.8,455.5 L109.9,455.5 L120.2,455.5 L121.3,455.5 L131.6,455.8 L142.0,456.2 L143.1,456.2 L143.6,456.2 L148.8,456.5 L149.3,456.5 L154.5,456.8 L155.0,456.8 L160.2,457.1 L165.3,457.4 L165.9,457.4 L166.4,457.4 L171.6,457.7 L172.1,457.8 L177.3,458.1 L177.8,458.1 L183.0,458.4 L188.2,458.7 L188.7,458.7 L189.2,458.8 L194.4,459.1 L194.9,459.1 L200.1,459.4 L200.6,459.5 L205.8,459.7 L206.3,459.8 L211.5,460.1 L216.7,460.3 L217.2,460.4 L217.7,460.4 L222.9,460.6 L224.0,460.7 L234.3,461.1 L235.4,461.1 L245.7,461.5 L246.8,461.6 L257.2,461.8 L267.6,462.0 L268.6,462.0 L269.6,462.0 L280.0,462.1 L280.8,462.1 L288.6,462.1 L289.3,462.1 L297.1,462.1 L298.1,462.0 L308.5,461.9 L319.0,461.6 L320.0,461.6 L321.0,461.6 L331.4,461.2 L332.4,461.2 L342.8,460.7 L353.2,460.1 L354.2,460.1 L354.7,460.1 L359.8,459.7 L360.3,459.7 L365.5,459.3 L366.0,459.3 L371.2,459.0 L381.6,458.1 L382.6,458.0 L383.6,457.9 L394.0,457.0 L394.7,456.9 L402.5,456.1 L403.2,456.1 L410.9,455.2 L411.4,455.1 L416.6,454.5 L417.1,454.5 L422.3,453.8 L422.7,453.8 L427.9,453.1 L428.8,453.0 L439.2,451.5 L440.1,451.4 L450.5,449.9 L451.4,449.7 L461.7,448.1 L462.4,448.0 L470.1,446.6 L470.6,446.5 L475.7,445.5 L476.1,445.5 L481.3,444.5 L486.4,443.5 L486.8,443.4 L487.3,443.3 L492.4,442.3 L493.1,442.1 L500.8,440.5 L501.7,440.3 L511.8,438.0 L512.7,437.8 L522.9,435.3 L523.8,435.1 L533.9,432.5 L534.3,432.4 L539.3,431.0 L539.8,430.9 L544.8,429.5 L545.7,429.2 L555.7,426.2 L556.5,426.0 L566.4,422.8 L567.3,422.5 L577.1,419.1 L577.9,418.8 L587.7,415.1 L588.5,414.8 L598.2,411.1 L599.0,410.8 L608.6,406.7 L609.2,406.5 L616.4,403.4 L616.8,403.2 L621.6,401.1 L622.0,400.9 L626.7,398.8 L627.3,398.5 L634.3,395.1 L634.9,394.9 L641.9,391.4 L642.3,391.2 L646.9,388.9 L647.3,388.7 L651.9,386.2 L652.3,386.0 L656.8,383.6 L657.2,383.4 L661.8,380.8 L662.1,380.6 L666.7,378.1 L667.0,377.9 L671.5,375.2 L671.9,375.0 L676.4,372.3 L676.7,372.1 L681.2,369.4 L681.5,369.2 L686.0,366.4 L686.3,366.2 L690.7,363.3 L691.0,363.1 L695.3,360.1 L695.6,359.8 L699.9,356.8 L700.2,356.6 L704.2,353.2 L704.5,353.0 L708.5,349.6 L708.8,349.3 L712.6,345.7 L712.9,345.4 L716.5,341.6 L716.8,341.3 L720.1,337.6 L720.5,337.0 L720.8,336.6 L721.0,336.4 L721.1,336.2 L721.2,336.1 L721.3,336.0 L721.3,335.9 L722.1,335.3 L721.7,335.7 L721.3,336.1 L720.4,337.7 L718.8,340.9 L712.9,349.8 L712.2,350.7 L711.1,352.1 L710.6,352.6 L705.3,358.2 L704.7,358.7 L698.7,363.9 L698.1,364.4 L697.5,364.9 L696.8,365.4 L690.4,370.5 L689.7,371.0 L688.9,371.5 L681.3,377.2 L680.5,377.8 L679.2,378.6 L666.2,387.5 L664.4,388.5 L662.5,389.6 L643.3,401.6 L641.2,402.8 L639.0,403.9 L617.3,416.5 L615.0,417.6 L593.5,429.0 L591.3,430.1 L589.2,431.0 L587.0,432.0 L564.9,442.9 L562.4,443.9 L538.6,455.0 L536.0,456.0 L533.8,456.9 L512.7,466.0 L510.6,466.8 L503.9,469.3 L499.5,471.0 L471.6,482.3 L439.5,493.6 L427.7,497.8 L424.9,498.8 L421.0,500.1 L416.7,501.5 L407.0,504.5 L377.6,514.0 L372.1,515.6 L352.8,520.7 L342.5,523.5 L337.6,524.6 L327.9,526.6 L309.5,531.0 L295.5,534.0 L271.2,538.0 L267.8,538.6 L252.2,540.7 L246.7,541.3 L233.3,542.7 L224.7,543.3 L217.4,543.7 L197.1,543.8 L189.0,543.9 L174.9,542.8 L159.4,541.8 L156.8,541.4 L136.0,538.1 L133.8,537.7 L123.5,535.4 L117.8,533.9Z " fill="#e2522b" fill-opacity=".14" stroke="#e2522b" stroke-width="1.6"/>
+<path d="M860.5,171.0 L862.6,167.8 L863.0,166.8 L868.9,154.4 L869.0,154.2 L869.1,154.2 L869.1,154.2 L869.1,154.2 L869.1,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L868.7,154.6 L868.7,154.6 L868.7,154.7 L868.2,155.2 L868.0,155.6 L867.5,156.2 L866.8,157.0 L866.2,157.7 L864.5,159.7 L863.3,161.1 L859.5,165.3 L849.0,176.2 L844.9,180.5 L844.3,181.0 L836.9,188.1 L826.4,198.2 L815.4,207.7 L807.6,214.4 L806.5,215.3 L793.7,225.4 L788.1,229.7 L782.4,233.8 L769.2,243.3 L768.0,244.2 L759.3,249.7 L747.0,257.5 L734.3,264.5 L725.3,269.4 L724.5,269.8 L711.7,276.0 L691.6,285.5 L690.2,286.1 L689.4,286.6 L689.1,286.7 L679.3,292.0 L674.9,295.1 L672.6,296.7 L670.3,299.0 L670.1,299.2 L669.5,300.0 L668.9,300.9 L668.6,301.6 L668.5,301.8 L668.4,302.1 L668.5,302.6 L668.6,303.0 L668.6,303.2 L668.7,303.3 L669.3,304.2 L669.9,305.2 L670.9,306.0 L672.2,307.0 L674.0,307.8 L675.0,308.4 L675.6,308.7 L677.3,309.0 L678.5,309.3 L680.7,309.9 L681.9,310.2 L684.3,310.5 L689.9,310.7 L690.8,310.7 L695.0,310.3 L699.7,309.9 L708.4,308.2 L709.7,307.8 L717.3,305.7 L718.1,305.4 L719.0,305.1 L720.0,304.7 L721.6,304.1 L730.8,300.7 L734.3,299.2 L734.8,298.9 L735.4,298.7 L736.3,298.3 L740.2,296.3 L744.9,293.9 L747.3,292.5 L759.3,285.4 L759.8,285.1 L760.3,284.8 L760.7,284.5 L768.2,278.9 L778.6,271.1 L788.2,262.1 L794.9,255.8 L795.9,254.8 L805.8,243.9 L810.0,239.2 L822.3,224.3 L824.2,221.9 L829.9,214.6 L837.9,204.2 L845.5,193.6 L850.9,186.0 L851.3,185.5 L851.6,185.0 L860.5,171.0Z " fill="#e2522b" fill-opacity=".14" stroke="#e2522b" stroke-width="1.6"/>
+<path d="M849.8,122.4 L850.8,121.7 L854.2,119.2 L857.7,116.5 L858.8,115.4 L862.5,111.6 L865.1,108.9 L868.3,104.7 L870.0,102.5 L870.3,102.1 L870.8,101.2 L873.9,96.3 L876.4,91.7 L882.2,79.2 L884.3,74.4 L886.7,68.3 L890.5,58.0 L892.5,48.9 L892.6,48.5 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.5,48.6 L892.2,49.2 L886.1,60.9 L880.0,70.5 L876.3,76.2 L873.1,80.5 L868.0,87.3 L861.8,94.6 L859.7,97.1 L856.8,100.2 L856.1,101.0 L850.0,106.7 L846.6,109.7 L834.1,120.7 L833.4,121.4 L833.3,121.5 L833.2,121.6 L832.4,122.5 L831.3,123.8 L831.2,124.1 L830.7,125.1 L830.4,125.7 L830.4,125.7 L830.4,125.8 L830.4,126.3 L830.5,126.5 L830.6,126.7 L830.6,126.8 L830.6,126.8 L830.6,126.8 L831.4,127.4 L831.8,127.4 L833.1,127.9 L833.6,128.0 L833.8,128.1 L834.5,128.0 L835.9,127.8 L838.3,127.7 L840.0,127.1 L840.6,127.0 L842.1,126.4 L843.9,125.7 L848.4,123.3 L849.0,123.0 L849.8,122.4Z " fill="#e2522b" fill-opacity=".14" stroke="#e2522b" stroke-width="1.6"/>
+<path d="M676.0,367.2 L678.5,366.1 L678.7,366.0 L681.2,364.8 L681.5,364.7 L685.9,362.6 L688.4,361.3 L688.5,361.2 L691.0,360.0 L694.6,358.0 L694.9,357.8 L697.3,356.5 L697.4,356.4 L699.8,355.0 L703.6,352.6 L703.9,352.4 L706.1,350.8 L706.4,350.6 L710.0,347.7 L712.0,345.9 L712.1,345.7 L714.0,343.8 L718.6,338.8 L718.9,338.5 L720.5,336.8 L722.1,335.3 L720.0,337.0 L719.5,337.5 L718.3,338.3 L718.1,338.5 L717.9,338.6 L717.6,338.8 L717.1,339.1 L716.5,339.6 L715.6,340.2 L711.8,343.0 L711.0,343.5 L707.1,346.1 L706.3,346.6 L702.3,348.8 L701.6,349.3 L700.8,349.7 L696.8,351.8 L692.6,353.9 L691.8,354.3 L687.6,356.2 L686.8,356.6 L682.5,358.4 L681.7,358.7 L677.4,360.4 L676.6,360.7 L672.3,362.4 L671.4,362.7 L667.1,364.2 L666.2,364.5 L661.9,366.0 L661.0,366.3 L656.6,367.7 L655.8,368.0 L651.4,369.4 L650.5,369.6 L646.1,371.0 L645.2,371.2 L640.8,372.5 L639.9,372.7 L635.5,373.9 L634.6,374.2 L633.3,374.5 L626.6,376.3 L619.9,377.9 L618.6,378.2 L614.1,379.3 L613.2,379.5 L608.7,380.5 L607.8,380.7 L601.1,382.1 L599.8,382.4 L590.7,384.2 L589.0,384.6 L579.9,386.2 L578.1,386.6 L569.0,388.1 L567.3,388.4 L558.1,389.8 L556.4,390.1 L547.2,391.4 L545.5,391.7 L536.3,392.9 L534.6,393.1 L530.0,393.7 L529.1,393.8 L524.5,394.3 L523.6,394.5 L514.5,395.5 L512.7,395.7 L503.5,396.6 L501.8,396.8 L492.6,397.6 L490.8,397.7 L489.5,397.8 L482.6,398.4 L478.0,398.7 L477.1,398.8 L472.5,399.1 L471.6,399.2 L467.0,399.5 L466.1,399.6 L461.5,399.8 L460.6,399.9 L453.7,400.3 L452.4,400.3 L443.1,400.8 L441.4,400.9 L432.2,401.2 L430.4,401.3 L421.2,401.6 L419.4,401.6 L414.8,401.7 L413.9,401.7 L409.3,401.8 L408.4,401.9 L403.8,401.9 L402.9,401.9 L396.0,402.0 L394.6,402.0 L387.7,402.1 L386.4,402.1 L377.2,402.1 L375.4,402.1 L366.2,402.0 L364.4,402.0 L359.8,401.9 L358.9,401.9 L354.3,401.8 L353.4,401.8 L348.8,401.7 L347.9,401.7 L338.7,401.4 L336.9,401.4 L327.7,401.1 L325.9,401.0 L316.7,400.7 L314.9,400.6 L305.7,400.2 L304.0,400.1 L294.7,399.6 L293.0,399.5 L286.1,399.1 L284.7,399.1 L277.8,398.6 L276.5,398.6 L267.3,398.0 L265.5,397.8 L256.3,397.2 L254.6,397.1 L245.3,396.4 L243.6,396.2 L234.4,395.5 L232.6,395.4 L223.4,394.6 L221.7,394.5 L217.1,394.1 L216.2,394.0 L215.3,393.9 L210.7,393.5 L206.1,393.1 L205.3,393.1 L200.6,392.7 L199.8,392.6 L195.2,392.2 L194.3,392.1 L193.4,392.0 L188.8,391.6 L184.2,391.2 L183.4,391.1 L182.5,391.0 L177.9,390.6 L173.3,390.2 L172.4,390.1 L167.8,389.7 L166.9,389.6 L162.3,389.2 L161.5,389.2 L156.8,388.8 L156.0,388.7 L151.4,388.3 L150.5,388.3 L149.6,388.2 L145.0,387.9 L135.8,387.3 L134.0,387.2 L132.3,387.1 L123.1,386.7 L113.8,386.5 L112.1,386.4 L105.1,386.3 L103.8,386.3 L96.9,386.2 L95.6,386.2 L94.7,386.2 L90.1,386.2 L85.4,386.3 L84.6,386.3 L79.9,386.3 L79.1,386.3 L78.2,386.4 L73.6,386.5 L69.0,386.6 L68.1,386.6 L63.5,386.8 L62.6,386.9 L61.7,386.9 L57.1,387.2 L51.6,387.9 L47.9,388.3 L41.8,389.0 L41.1,389.3 L39.8,389.8 L38.6,390.1 L36.6,391.6 L35.9,392.2 L35.6,393.0 L35.1,394.1 L34.9,394.7 L34.7,396.7 L34.6,397.6 L34.8,399.4 L35.2,402.4 L35.3,403.6 L35.4,403.9 L35.4,404.2 L36.9,408.4 L38.2,411.2 L40.3,414.9 L41.7,417.1 L44.3,420.5 L46.7,423.5 L46.8,423.6 L46.9,423.7 L50.7,427.5 L53.0,429.6 L55.5,431.5 L61.5,436.2 L72.7,442.9 L75.6,444.7 L80.7,447.3 L91.3,452.2 L98.0,454.9 L107.0,458.1 L108.4,458.6 L110.8,459.3 L126.3,464.0 L130.9,465.1 L144.3,468.1 L145.8,468.4 L149.4,469.0 L164.0,471.5 L181.0,473.4 L183.6,473.7 L187.3,473.9 L203.4,474.7 L208.6,474.7 L221.2,474.7 L223.2,474.6 L240.8,473.6 L242.9,473.5 L244.7,473.3 L274.0,470.3 L282.2,469.2 L316.1,463.8 L320.6,463.2 L321.7,463.0 L394.4,448.7 L399.0,447.8 L401.4,447.3 L469.0,431.9 L476.5,430.2 L481.3,429.0 L482.2,428.8 L487.0,427.6 L497.6,424.9 L502.4,423.7 L506.0,422.8 L508.4,422.1 L520.1,419.0 L523.6,418.2 L526.1,417.5 L529.9,416.4 L534.9,415.1 L540.0,413.6 L553.6,409.7 L557.8,408.6 L561.7,407.5 L564.3,406.7 L566.9,405.9 L569.5,405.2 L581.6,401.5 L584.2,400.7 L586.8,399.9 L589.4,399.1 L592.0,398.2 L594.5,397.4 L598.6,396.2 L612.1,391.7 L612.8,391.5 L615.4,390.7 L615.6,390.6 L618.2,389.7 L618.4,389.6 L621.0,388.7 L621.1,388.7 L623.8,387.8 L626.4,386.9 L626.5,386.8 L639.4,382.1 L640.0,381.9 L642.6,381.0 L642.8,380.9 L645.4,379.9 L645.6,379.8 L648.1,378.9 L648.3,378.8 L650.9,377.8 L651.4,377.6 L662.5,373.1 L665.1,372.0 L665.2,372.0 L667.8,370.9 L668.0,370.8 L670.5,369.7 L670.8,369.6 L676.0,367.2Z " fill="#0d1117" fill-opacity=".08" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M783.3,233.3 L783.2,233.3 L783.2,233.4 L783.1,233.4 L783.1,233.4 L783.0,233.5 L782.9,233.5 L782.9,233.6 L782.8,233.7 L782.7,233.7 L767.5,244.3 L763.7,247.0 L757.2,251.1 L749.0,256.3 L739.0,262.0 L736.8,263.3 L735.1,264.2 L716.2,273.9 L712.9,275.5 L695.6,283.6 L688.3,287.3 L678.0,292.8 L674.2,295.6 L673.1,296.3 L669.8,299.6 L669.5,300.0 L668.7,301.4 L668.6,301.6 L668.4,302.4 L668.6,303.1 L668.6,303.3 L668.7,303.4 L669.6,304.8 L670.6,305.8 L672.2,307.0 L673.2,307.6 L675.6,308.7 L683.1,310.2 L684.3,310.5 L688.9,310.7 L692.2,310.6 L702.2,309.4 L703.6,309.2 L704.5,309.0 L712.7,307.0 L713.4,306.9 L716.7,305.8 L724.0,303.4 L728.8,301.4 L736.0,298.4 L744.0,294.4 L746.9,292.9 L752.6,289.5 L754.7,288.3 L759.7,285.1 L769.1,278.6 L776.4,272.6 L782.9,267.3 L788.3,262.3 L789.0,261.6 L799.4,251.1 L799.5,251.0 L799.6,250.8 L799.8,250.6 L800.0,250.4 L800.4,250.0 L800.7,249.6 L801.2,249.2 L801.6,248.7 L811.9,236.8 L817.3,230.5 L823.6,222.6 L833.5,210.0 L834.2,209.1 L835.0,208.0 L836.1,206.6 L837.4,204.8 L843.6,196.2 L857.8,175.6 L860.3,171.7 L864.8,162.9 L868.4,155.4 L869.0,154.3 L869.0,154.2 L869.1,154.2 L869.1,154.2 L869.1,154.2 L869.1,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L869.0,154.2 L864.6,159.4 L857.7,167.2 L854.4,170.6 L841.9,183.4 L841.6,183.7 L841.5,183.8 L827.4,197.2 L826.6,197.9 L825.8,198.7 L825.1,199.3 L824.4,199.9 L812.0,210.6 L805.4,216.2 L798.6,221.5 L787.0,230.5 L785.6,231.6 L784.6,232.3 L784.0,232.7 L783.6,233.0 L783.5,233.2 L783.4,233.2 L783.3,233.2 L783.3,233.3 L783.3,233.3 L783.3,233.3 L783.3,233.3Z " fill="#0d1117" fill-opacity=".08" stroke="#0d1117" stroke-width="1.6"/>
+<path d="M881.4,81.2 L886.1,69.9 L886.6,68.7 L887.0,67.6 L887.4,66.5 L890.9,56.4 L891.4,54.8 L892.5,48.9 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.4 L892.6,48.5 L892.3,49.2 L888.4,56.5 L884.3,63.9 L877.2,74.7 L873.1,80.7 L865.7,90.1 L865.2,90.8 L856.6,100.4 L856.6,100.5 L856.5,100.5 L855.6,101.3 L848.5,108.0 L847.5,109.0 L845.9,110.4 L844.7,111.4 L837.5,117.5 L836.7,118.2 L834.6,120.3 L832.8,122.0 L831.0,124.6 L830.6,125.4 L830.4,126.0 L830.4,126.2 L830.4,126.4 L830.5,126.6 L831.0,127.0 L832.0,127.7 L832.8,127.8 L833.8,128.1 L836.9,127.9 L838.2,127.7 L842.6,126.1 L843.7,125.8 L845.7,124.8 L850.7,121.9 L850.9,121.8 L851.0,121.7 L851.7,121.1 L860.8,113.6 L864.8,109.1 L866.7,106.9 L868.7,104.3 L868.8,104.2 L871.7,99.8 L875.3,93.8 L879.0,86.2 L881.4,81.2Z " fill="#0d1117" fill-opacity=".08" stroke="#0d1117" stroke-width="1.6"/>
+<line x1="188" y1="325" x2="207" y2="390" stroke="#0d1117" stroke-opacity=".5" stroke-width="1"/><circle cx="208" cy="393.3" r="3" fill="#0d1117"/>
+<text x="188" y="317" text-anchor="start" style="font-family:Inter,system-ui,sans-serif;font-size:15px;fill:#0d1117;font-weight:600">Centerline: S-1223 main element</text>
+<line x1="280" y1="592" x2="299" y2="536" stroke="#e2522b" stroke-opacity=".5" stroke-width="1"/><circle cx="300" cy="533" r="3" fill="#e2522b"/>
+<text x="280" y="612" text-anchor="start" style="font-family:Inter,system-ui,sans-serif;font-size:15px;fill:#e2522b;font-weight:600">Near the tip: MSHD main element</text>
+<text x="801" y="311" text-anchor="start" style="font-family:Inter,system-ui,sans-serif;font-size:14px;fill:#5e6673;font-weight:500">Second element</text>
+<text x="869" y="49" text-anchor="end" style="font-family:Inter,system-ui,sans-serif;font-size:14px;fill:#5e6673;font-weight:500">Third element</text>
+<line x1="6" y1="231" x2="70" y2="231" stroke="#5e6673" stroke-width="1.5"/><path d="M70,231 l-9,-5 v10z" fill="#5e6673"/>
+<text x="6" y="221" text-anchor="start" style="font-family:Inter,system-ui,sans-serif;font-size:12px;fill:#5e6673;font-weight:600">AIRFLOW</text>
+</svg></div><figcaption>Sections through the wing at the centerline (black) and near the tip (orange), overlaid. The main element changes from an S-1223 section in the middle to an MSHD section at the tips.</figcaption></figure>
+  </div>
 
-    </section><!-- /Portfolio Details Section -->
-
-  </main>
-
-  <footer id="footer" class="footer accent-background">
-
-    <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Aleksandr</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://www.linkedin.com/in/amnats"><i class="bi bi-linkedin"></i></a>
-        <a href="mailto:a.mnatsakanyan@ufl.edu"><i class="bi bi-envelope"></i></a>
-      </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-      </div>
+  <div class="p-body rv"><h2><span class="no mono">03</span>Aerodynamics</h2><div class="txt">
+    <h3>300+ simulations</h3>
+    <p>The wing was tuned in STAR-CCM+ with 300+ simulations, run through Design Manager across six design speeds. The study charted below, for example, moved the third element and compared downforce against drag.</p>
+    <h3>Result</h3>
+    <p>A rules-compliant wing that is 14% lighter than last year&#x27;s wing and 8% more aerodynamically efficient, and moves the center of pressure rearward. In CFD it made 10% more downforce, and on the car it brought lap times down 2–3%.</p>
+  </div></div>
+  <div class="p-wide figs wg-cfd">
+    <figure class="rv " data-zoom><div class="frame "><img src="img/wing-pressure-centre.jpg" alt="Pressure field around the three elements at the centerline, with the headrest and hoop ahead of the wing" loading="lazy" decoding="async"></div><figcaption>Pressure at the centerline, behind the headrest (S-1223 main element). Red is high pressure, blue is suction.</figcaption></figure>
+    <figure class="rv " data-zoom><div class="frame "><img src="img/wing-pressure-tip.jpg" alt="Pressure field around the three elements at the wingtip" loading="lazy" decoding="async"></div><figcaption>Pressure at the tip (MSHD main element), in clean air.</figcaption></figure>
+    <figure class="rv " data-zoom><div class="frame "><img src="img/wing-velocity-centre.jpg" alt="Velocity field with flow lines around the three elements at the centerline" loading="lazy" decoding="async"></div><figcaption>Velocity at the centerline.</figcaption></figure>
+    <figure class="rv " data-zoom><div class="frame "><img src="img/wing-velocity-tip.jpg" alt="Velocity field with flow lines around the three elements at the wingtip" loading="lazy" decoding="async"></div><figcaption>Velocity at the tip.</figcaption></figure>
+  </div>
+  <div class="p-wide figs wg-one">
+    <figure class="rv" data-zoom style="max-width:980px;margin-inline:auto"><div class="frame"><img src="img/wing-fullcar-back.jpg" alt="Full-car CFD run seen from behind: static pressure on the car, with strong suction under the rear wing elements" loading="lazy" decoding="async"></div><figcaption>The full-car run with this wing (version 2.8), seen from behind. Blue is suction: it runs across the underside of the rear wing elements from endplate to endplate.</figcaption></figure>
+  </div>
+  <div class="p-wide figs" style="align-items:start">
+    <figure class="rv" data-zoom><div class="frame"><img src="img/wing-fullcar-pressure-28.jpg" alt="Full-car CFD run from the front three-quarter view: static pressure on the car and on its center plane" loading="lazy" decoding="async"></div><figcaption>From the front: pressure on the car and on its center plane. Red is high pressure.</figcaption></figure>
+    <figure class="rv" data-zoom><div class="frame"><img src="img/wing-fullcar-side.jpg" alt="Side view of the full-car CFD run: static pressure on the center plane of the car" loading="lazy" decoding="async"></div><figcaption>On the center plane: high pressure above the wing and suction under it, with the helmet and headrest just ahead of the wing&#x27;s middle.</figcaption></figure>
+  </div>
+  <div class="p-wide figs wg-one">
+    <figure class="rv" data-zoom style="max-width:980px;margin-inline:auto"><div class="frame"><img src="img/wing-fullcar-streamlines.jpg" alt="Streamlines over the full car colored by speed, passing the helmet and the rear wing" loading="lazy" decoding="async"></div><figcaption>Streamlines colored by speed (mph). Air that has passed the helmet and roll hoop arrives slow (blue) at the middle of the wing, while the flow under the wing speeds up (red).</figcaption></figure>
+  </div>
+  <div class="p-wide split wg-split">
+    <div class="chart rv"><div class="chart-head"><h3>Where the downforce comes from</h3><p>Forces from the full-car run with this wing at 35 mph: 127.9 lbf of downforce for 48.5 lbf of drag, a ratio of 2.64. The rear wing makes a third of the downforce and more drag than any other part, which is the drag the drag reduction system goes after. On the car it makes 43.6 lbf, less than the 54 to 65 lbf it made on its own in the study beside this chart, because the car body and the driver disturb the air that reaches it.</p></div>
+      <div class="wg-chart"><svg viewBox="0 0 560 300" role="img" aria-labelledby="fct"><title id="fct">Downforce and drag of each part of the car in the full-car run</title><line x1="150.0" x2="150.0" y1="26" y2="262" stroke="#e6e9ed"/><text x="150.0" y="280" text-anchor="middle" class="ax">-10</text><line x1="202.9" x2="202.9" y1="26" y2="262" stroke="#9aa1ab"/><text x="202.9" y="280" text-anchor="middle" class="ax">0</text><line x1="255.7" x2="255.7" y1="26" y2="262" stroke="#e6e9ed"/><text x="255.7" y="280" text-anchor="middle" class="ax">10</text><line x1="308.6" x2="308.6" y1="26" y2="262" stroke="#e6e9ed"/><text x="308.6" y="280" text-anchor="middle" class="ax">20</text><line x1="361.4" x2="361.4" y1="26" y2="262" stroke="#e6e9ed"/><text x="361.4" y="280" text-anchor="middle" class="ax">30</text><line x1="414.3" x2="414.3" y1="26" y2="262" stroke="#e6e9ed"/><text x="414.3" y="280" text-anchor="middle" class="ax">40</text><line x1="467.1" x2="467.1" y1="26" y2="262" stroke="#e6e9ed"/><text x="467.1" y="280" text-anchor="middle" class="ax">50</text><line x1="520.0" x2="520.0" y1="26" y2="262" stroke="#e6e9ed"/><text x="520.0" y="280" text-anchor="middle" class="ax">60</text><text x="335" y="298" text-anchor="middle" class="ax">lbf</text><text x="140" y="53" text-anchor="end" font-size="13" fill="#1b1f24">Front wing</text><rect x="202.9" y="34" width="202.2" height="16" rx="2" fill="#e2522b"/><text x="411.0" y="46" text-anchor="start" font-size="11.5" fill="#1b1f24">38.2</text><rect x="202.9" y="54" width="17.9" height="16" rx="2" fill="#59616c"/><text x="226.7" y="66" text-anchor="start" font-size="11.5" fill="#1b1f24">3.4</text><text x="140" y="111" text-anchor="end" font-size="13" fill="#1b1f24">Rear wing</text><rect x="202.9" y="92" width="230.7" height="16" rx="2" fill="#e2522b"/><text x="439.5" y="104" text-anchor="start" font-size="11.5" fill="#1b1f24">43.6</text><rect x="202.9" y="112" width="108.8" height="16" rx="2" fill="#59616c"/><text x="317.7" y="124" text-anchor="start" font-size="11.5" fill="#1b1f24">20.6</text><text x="140" y="169" text-anchor="end" font-size="13" fill="#1b1f24">Undertray</text><rect x="202.9" y="150" width="271.1" height="16" rx="2" fill="#e2522b"/><text x="480.0" y="162" text-anchor="start" font-size="11.5" fill="#1b1f24">51.3</text><rect x="202.9" y="170" width="24.9" height="16" rx="2" fill="#59616c"/><text x="233.8" y="182" text-anchor="start" font-size="11.5" fill="#1b1f24">4.7</text><text x="140" y="227" text-anchor="end" font-size="13" fill="#1b1f24">Rest of the car</text><rect x="174.9" y="208" width="28.0" height="16" rx="2" fill="#e2522b"/><text x="168.9" y="220" text-anchor="end" font-size="11.5" fill="#1b1f24">-5.3</text><rect x="202.9" y="228" width="104.8" height="16" rx="2" fill="#59616c"/><text x="313.7" y="240" text-anchor="start" font-size="11.5" fill="#1b1f24">19.8</text></svg></div><p class="wg-key"><span style="background:#e2522b"></span>Downforce <span style="background:#59616c"></span>Drag</p>
+      <details class="chart-table"><summary>Show the numbers</summary><div class="scroll"><table><thead><tr><th>Part</th><th>Downforce (lbf)</th><th>Drag (lbf)</th></tr></thead><tbody><tr><td>Front wing</td><td>38.25</td><td>3.38</td></tr><tr><td>Rear wing</td><td>43.64</td><td>20.59</td></tr><tr><td>Undertray</td><td>51.29</td><td>4.71</td></tr><tr><td>Rest of the car</td><td>-5.29</td><td>19.83</td></tr><tr><td><b>Whole car</b></td><td><b>127.89</b></td><td><b>48.51</b></td></tr></tbody></table></div><p class="muted" style="font-size:13px">Rest of the car is the whole car minus the three parts above. Downforce to drag for the whole car: 2.64.</p></details>
     </div>
+    <div class="chart rv"><div class="chart-head"><h3>One study out of the 300+ runs</h3><p>A Design Manager study from September 2023 that moved the third element: its angle (−7° to +5°) and its position in two directions (up to about 11 mm). Each dot is one of the 49 designs that finished, with the forces from the last iteration of its run.</p></div>
+      <div class="wg-chart"><svg viewBox="0 0 560 330" role="img" aria-labelledby="dmt"><title id="dmt">Downforce against drag for the 49 finished designs of one Design Manager study</title><line x1="52" x2="544" y1="286.0" y2="286.0" stroke="#dfe3e8"/><text x="44" y="290.0" text-anchor="end" class="ax">54</text><line x1="52" x2="544" y1="240.7" y2="240.7" stroke="#dfe3e8"/><text x="44" y="244.7" text-anchor="end" class="ax">56</text><line x1="52" x2="544" y1="195.3" y2="195.3" stroke="#dfe3e8"/><text x="44" y="199.3" text-anchor="end" class="ax">58</text><line x1="52" x2="544" y1="150.0" y2="150.0" stroke="#dfe3e8"/><text x="44" y="154.0" text-anchor="end" class="ax">60</text><line x1="52" x2="544" y1="104.7" y2="104.7" stroke="#dfe3e8"/><text x="44" y="108.7" text-anchor="end" class="ax">62</text><line x1="52" x2="544" y1="59.3" y2="59.3" stroke="#dfe3e8"/><text x="44" y="63.3" text-anchor="end" class="ax">64</text><line x1="52" x2="544" y1="14.0" y2="14.0" stroke="#dfe3e8"/><text x="44" y="18.0" text-anchor="end" class="ax">66</text><text x="52.0" y="304" text-anchor="middle" class="ax">19</text><text x="175.0" y="304" text-anchor="middle" class="ax">21</text><text x="298.0" y="304" text-anchor="middle" class="ax">23</text><text x="421.0" y="304" text-anchor="middle" class="ax">25</text><text x="544.0" y="304" text-anchor="middle" class="ax">27</text><text x="298" y="324" text-anchor="middle" class="ax">Rear wing drag (lbf)</text><text transform="translate(13 150) rotate(-90)" text-anchor="middle" class="ax">Rear wing downforce (lbf)</text><circle cx="96.7" cy="269.5" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>54.7 lbf downforce, 19.7 lbf drag (angle +0°, shift Y -5.0 mm, Z +5.6 mm)</title></circle><circle cx="104.3" cy="276.7" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>54.4 lbf downforce, 19.9 lbf drag (angle -5°, shift Y -3.0 mm, Z -3.9 mm)</title></circle><circle cx="110.4" cy="267.5" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>54.8 lbf downforce, 19.9 lbf drag (angle -3°, shift Y -3.0 mm, Z +5.6 mm)</title></circle><circle cx="125.5" cy="258.5" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>55.2 lbf downforce, 20.2 lbf drag (angle -4°, shift Y -1.2 mm, Z +5.6 mm)</title></circle><circle cx="144.4" cy="250.3" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>55.6 lbf downforce, 20.5 lbf drag (angle -6°, shift Y +0.0 mm, Z +5.6 mm)</title></circle><circle cx="169.6" cy="231.0" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>56.4 lbf downforce, 20.9 lbf drag (angle -5°, shift Y +1.5 mm, Z +8.0 mm)</title></circle><circle cx="304.0" cy="120.5" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>61.3 lbf downforce, 23.1 lbf drag (angle +5°, shift Y +10.0 mm, Z -3.9 mm)</title></circle><circle cx="343.4" cy="103.9" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>62.0 lbf downforce, 23.7 lbf drag (angle +0°, shift Y +9.0 mm, Z -11.0 mm)</title></circle><circle cx="356.6" cy="108.6" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>61.8 lbf downforce, 24.0 lbf drag (angle -6°, shift Y +7.8 mm, Z +8.0 mm)</title></circle><circle cx="358.3" cy="94.7" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>62.4 lbf downforce, 24.0 lbf drag (angle +3°, shift Y +8.1 mm, Z +8.0 mm)</title></circle><circle cx="371.4" cy="89.6" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>62.7 lbf downforce, 24.2 lbf drag (angle +0°, shift Y +9.0 mm, Z -3.9 mm)</title></circle><circle cx="380.7" cy="85.8" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>62.8 lbf downforce, 24.3 lbf drag (angle +0°, shift Y +6.5 mm, Z -8.6 mm)</title></circle><circle cx="384.3" cy="88.4" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>62.7 lbf downforce, 24.4 lbf drag (angle -3°, shift Y +9.0 mm, Z +0.9 mm)</title></circle><circle cx="390.5" cy="77.3" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.2 lbf downforce, 24.5 lbf drag (angle +3°, shift Y -3.1 mm, Z -1.5 mm)</title></circle><circle cx="391.9" cy="83.7" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>62.9 lbf downforce, 24.5 lbf drag (angle -4°, shift Y +9.0 mm, Z -11.0 mm)</title></circle><circle cx="394.4" cy="84.7" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>62.9 lbf downforce, 24.6 lbf drag (angle -4°, shift Y +9.0 mm, Z -1.5 mm)</title></circle><circle cx="396.4" cy="80.8" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.1 lbf downforce, 24.6 lbf drag (angle -3°, shift Y +7.8 mm, Z -1.5 mm)</title></circle><circle cx="404.7" cy="70.9" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.5 lbf downforce, 24.7 lbf drag (angle +1°, shift Y -3.1 mm, Z -11.0 mm)</title></circle><circle cx="408.7" cy="79.5" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.1 lbf downforce, 24.8 lbf drag (angle -7°, shift Y +9.0 mm, Z -3.9 mm)</title></circle><circle cx="410.8" cy="71.0" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.5 lbf downforce, 24.8 lbf drag (angle -1°, shift Y +6.5 mm, Z +0.9 mm)</title></circle><circle cx="411.4" cy="74.9" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.3 lbf downforce, 24.8 lbf drag (angle -2°, shift Y -1.0 mm, Z +5.6 mm)</title></circle><circle cx="414.0" cy="75.2" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.3 lbf downforce, 24.9 lbf drag (angle -5°, shift Y +8.1 mm, Z +3.2 mm)</title></circle><circle cx="414.1" cy="74.7" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.3 lbf downforce, 24.9 lbf drag (angle -5°, shift Y +6.5 mm, Z +8.0 mm)</title></circle><circle cx="417.3" cy="65.6" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.7 lbf downforce, 24.9 lbf drag (angle +0°, shift Y +1.5 mm, Z -8.6 mm)</title></circle><circle cx="418.4" cy="67.5" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.6 lbf downforce, 25.0 lbf drag (angle -1°, shift Y +7.5 mm, Z +8.0 mm)</title></circle><circle cx="418.6" cy="65.9" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.7 lbf downforce, 25.0 lbf drag (angle -1°, shift Y +0.2 mm, Z -11.0 mm)</title></circle><circle cx="428.3" cy="61.4" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.9 lbf downforce, 25.1 lbf drag (angle +0°, shift Y +4.0 mm, Z +3.2 mm)</title></circle><circle cx="428.4" cy="59.5" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.0 lbf downforce, 25.1 lbf drag (angle +0°, shift Y +0.0 mm, Z +0.0 mm)</title></circle><circle cx="430.9" cy="59.8" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.0 lbf downforce, 25.2 lbf drag (angle +0°, shift Y -1.0 mm, Z -8.6 mm)</title></circle><circle cx="436.7" cy="57.8" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.1 lbf downforce, 25.3 lbf drag (angle -1°, shift Y +1.5 mm, Z -8.6 mm)</title></circle><circle cx="437.2" cy="55.6" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.2 lbf downforce, 25.3 lbf drag (angle +0°, shift Y +1.5 mm, Z -1.5 mm)</title></circle><circle cx="438.7" cy="63.2" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.8 lbf downforce, 25.3 lbf drag (angle -3°, shift Y -5.0 mm, Z -3.9 mm)</title></circle><circle cx="439.8" cy="55.6" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.2 lbf downforce, 25.3 lbf drag (angle -1°, shift Y +0.2 mm, Z +8.0 mm)</title></circle><circle cx="442.3" cy="54.0" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.2 lbf downforce, 25.3 lbf drag (angle +0°, shift Y -1.0 mm, Z +5.6 mm)</title></circle><circle cx="446.0" cy="58.5" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.0 lbf downforce, 25.4 lbf drag (angle -5°, shift Y +4.5 mm, Z +8.0 mm)</title></circle><circle cx="446.5" cy="59.2" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.0 lbf downforce, 25.4 lbf drag (angle -7°, shift Y +7.5 mm, Z +3.2 mm)</title></circle><circle cx="447.5" cy="54.0" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.2 lbf downforce, 25.4 lbf drag (angle -1°, shift Y -1.0 mm, Z -1.5 mm)</title></circle><circle cx="449.5" cy="52.0" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.3 lbf downforce, 25.5 lbf drag (angle -1°, shift Y +3.0 mm, Z +3.2 mm)</title></circle><circle cx="451.1" cy="57.5" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.1 lbf downforce, 25.5 lbf drag (angle -6°, shift Y +6.0 mm, Z -6.2 mm)</title></circle><circle cx="455.0" cy="62.6" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>63.9 lbf downforce, 25.6 lbf drag (angle -7°, shift Y -1.0 mm, Z -6.2 mm)</title></circle><circle cx="456.7" cy="49.5" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.4 lbf downforce, 25.6 lbf drag (angle -3°, shift Y -1.5 mm, Z -11.0 mm)</title></circle><circle cx="456.9" cy="49.9" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.4 lbf downforce, 25.6 lbf drag (angle -2°, shift Y -1.5 mm, Z -1.5 mm)</title></circle><circle cx="459.6" cy="50.9" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.4 lbf downforce, 25.6 lbf drag (angle -4°, shift Y +5.2 mm, Z -1.5 mm)</title></circle><circle cx="460.3" cy="48.2" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.5 lbf downforce, 25.6 lbf drag (angle -2°, shift Y +4.4 mm, Z +8.0 mm)</title></circle><circle cx="476.2" cy="41.3" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.8 lbf downforce, 25.9 lbf drag (angle -3°, shift Y +2.8 mm, Z -1.5 mm)</title></circle><circle cx="485.3" cy="37.6" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>65.0 lbf downforce, 26.0 lbf drag (angle -5°, shift Y +0.6 mm, Z -11.0 mm)</title></circle><circle cx="489.2" cy="38.6" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>64.9 lbf downforce, 26.1 lbf drag (angle -7°, shift Y +1.5 mm, Z -11.0 mm)</title></circle><circle cx="489.7" cy="34.3" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>65.1 lbf downforce, 26.1 lbf drag (angle -4°, shift Y +3.0 mm, Z +0.9 mm)</title></circle><circle cx="503.2" cy="32.8" r="4.5" fill="#e2522b" fill-opacity=".7" stroke="#fff" stroke-width=".8"><title>65.2 lbf downforce, 26.3 lbf drag (angle -7°, shift Y +5.2 mm, Z -3.9 mm)</title></circle><circle cx="503.2" cy="32.8" r="7.5" fill="none" stroke="#1b1f24" stroke-width="1.2"/><text x="492.2" y="20.8" text-anchor="end" font-size="11.5" fill="#1b1f24">Most downforce</text><circle cx="96.7" cy="269.5" r="7.5" fill="none" stroke="#1b1f24" stroke-width="1.2"/><text x="110.7" y="282.5" text-anchor="start" font-size="11.5" fill="#1b1f24">Best downforce / drag</text></svg></div>
+      <details class="chart-table"><summary>Show the numbers</summary><div class="scroll"><table><thead><tr><th>#</th><th>Angle (°)</th><th>Shift Y (mm)</th><th>Shift Z (mm)</th><th>Downforce (lbf)</th><th>Drag (lbf)</th><th>Downforce / drag</th></tr></thead><tbody><tr><td>1</td><td>-7</td><td>+5.25</td><td>-3.88</td><td>65.17</td><td>26.34</td><td>2.47</td></tr><tr><td>2</td><td>-4</td><td>+3.00</td><td>+0.88</td><td>65.11</td><td>26.12</td><td>2.49</td></tr><tr><td>3</td><td>-5</td><td>+0.62</td><td>-11.00</td><td>64.96</td><td>26.05</td><td>2.49</td></tr><tr><td>4</td><td>-7</td><td>+1.50</td><td>-11.00</td><td>64.92</td><td>26.11</td><td>2.49</td></tr><tr><td>5</td><td>-3</td><td>+2.75</td><td>-1.50</td><td>64.80</td><td>25.90</td><td>2.50</td></tr><tr><td>6</td><td>-2</td><td>+4.38</td><td>+8.00</td><td>64.49</td><td>25.64</td><td>2.52</td></tr><tr><td>7</td><td>-3</td><td>-1.50</td><td>-11.00</td><td>64.43</td><td>25.58</td><td>2.52</td></tr><tr><td>8</td><td>-2</td><td>-1.50</td><td>-1.50</td><td>64.42</td><td>25.58</td><td>2.52</td></tr><tr><td>9</td><td>-4</td><td>+5.25</td><td>-1.50</td><td>64.37</td><td>25.63</td><td>2.51</td></tr><tr><td>10</td><td>-1</td><td>+3.00</td><td>+3.25</td><td>64.32</td><td>25.46</td><td>2.53</td></tr><tr><td>11</td><td>+0</td><td>-1.00</td><td>+5.62</td><td>64.24</td><td>25.35</td><td>2.53</td></tr><tr><td>12</td><td>-1</td><td>-1.00</td><td>-1.50</td><td>64.23</td><td>25.43</td><td>2.53</td></tr><tr><td>13</td><td>+0</td><td>+1.50</td><td>-1.50</td><td>64.16</td><td>25.26</td><td>2.54</td></tr><tr><td>14</td><td>-1</td><td>+0.25</td><td>+8.00</td><td>64.16</td><td>25.31</td><td>2.54</td></tr><tr><td>15</td><td>-6</td><td>+6.00</td><td>-6.25</td><td>64.08</td><td>25.49</td><td>2.51</td></tr><tr><td>16</td><td>-1</td><td>+1.50</td><td>-8.62</td><td>64.07</td><td>25.25</td><td>2.54</td></tr><tr><td>17</td><td>-5</td><td>+4.50</td><td>+8.00</td><td>64.04</td><td>25.41</td><td>2.52</td></tr><tr><td>18</td><td>-7</td><td>+7.50</td><td>+3.25</td><td>64.01</td><td>25.42</td><td>2.52</td></tr><tr><td>19</td><td>+0</td><td>+0.00</td><td>+0.00</td><td>63.99</td><td>25.12</td><td>2.55</td></tr><tr><td>20</td><td>+0</td><td>-1.00</td><td>-8.62</td><td>63.98</td><td>25.16</td><td>2.54</td></tr><tr><td>21</td><td>+0</td><td>+4.00</td><td>+3.25</td><td>63.91</td><td>25.12</td><td>2.54</td></tr><tr><td>22</td><td>-7</td><td>-1.00</td><td>-6.25</td><td>63.86</td><td>25.55</td><td>2.50</td></tr><tr><td>23</td><td>-3</td><td>-5.00</td><td>-3.88</td><td>63.83</td><td>25.29</td><td>2.52</td></tr><tr><td>24</td><td>+0</td><td>+1.50</td><td>-8.62</td><td>63.72</td><td>24.94</td><td>2.56</td></tr><tr><td>25</td><td>-1</td><td>+0.25</td><td>-11.00</td><td>63.71</td><td>24.96</td><td>2.55</td></tr><tr><td>26</td><td>-1</td><td>+7.50</td><td>+8.00</td><td>63.64</td><td>24.96</td><td>2.55</td></tr><tr><td>27</td><td>+1</td><td>-3.12</td><td>-11.00</td><td>63.49</td><td>24.74</td><td>2.57</td></tr><tr><td>28</td><td>-1</td><td>+6.50</td><td>+0.88</td><td>63.49</td><td>24.83</td><td>2.56</td></tr><tr><td>29</td><td>-5</td><td>+6.50</td><td>+8.00</td><td>63.32</td><td>24.89</td><td>2.54</td></tr><tr><td>30</td><td>-2</td><td>-1.00</td><td>+5.62</td><td>63.31</td><td>24.84</td><td>2.55</td></tr><tr><td>31</td><td>-5</td><td>+8.12</td><td>+3.25</td><td>63.30</td><td>24.89</td><td>2.54</td></tr><tr><td>32</td><td>+3</td><td>-3.12</td><td>-1.50</td><td>63.21</td><td>24.50</td><td>2.58</td></tr><tr><td>33</td><td>-7</td><td>+9.00</td><td>-3.88</td><td>63.11</td><td>24.80</td><td>2.54</td></tr><tr><td>34</td><td>-3</td><td>+7.75</td><td>-1.50</td><td>63.05</td><td>24.60</td><td>2.56</td></tr><tr><td>35</td><td>-4</td><td>+9.00</td><td>-11.00</td><td>62.93</td><td>24.53</td><td>2.57</td></tr><tr><td>36</td><td>-4</td><td>+9.00</td><td>-1.50</td><td>62.88</td><td>24.57</td><td>2.56</td></tr><tr><td>37</td><td>+0</td><td>+6.50</td><td>-8.62</td><td>62.83</td><td>24.34</td><td>2.58</td></tr><tr><td>38</td><td>-3</td><td>+9.00</td><td>+0.88</td><td>62.72</td><td>24.40</td><td>2.57</td></tr><tr><td>39</td><td>+0</td><td>+9.00</td><td>-3.88</td><td>62.67</td><td>24.19</td><td>2.59</td></tr><tr><td>40</td><td>+3</td><td>+8.12</td><td>+8.00</td><td>62.44</td><td>23.98</td><td>2.60</td></tr><tr><td>41</td><td>+0</td><td>+9.00</td><td>-11.00</td><td>62.03</td><td>23.74</td><td>2.61</td></tr><tr><td>42</td><td>-6</td><td>+7.75</td><td>+8.00</td><td>61.83</td><td>23.95</td><td>2.58</td></tr><tr><td>43</td><td>+5</td><td>+10.00</td><td>-3.88</td><td>61.30</td><td>23.10</td><td>2.65</td></tr><tr><td>44</td><td>-5</td><td>+1.50</td><td>+8.00</td><td>56.43</td><td>20.91</td><td>2.70</td></tr><tr><td>45</td><td>-6</td><td>+0.00</td><td>+5.62</td><td>55.58</td><td>20.50</td><td>2.71</td></tr><tr><td>46</td><td>-4</td><td>-1.25</td><td>+5.62</td><td>55.21</td><td>20.20</td><td>2.73</td></tr><tr><td>47</td><td>-3</td><td>-3.00</td><td>+5.62</td><td>54.82</td><td>19.95</td><td>2.75</td></tr><tr><td>48</td><td>+0</td><td>-5.00</td><td>+5.62</td><td>54.73</td><td>19.73</td><td>2.77</td></tr><tr><td>49</td><td>-5</td><td>-3.00</td><td>-3.88</td><td>54.41</td><td>19.85</td><td>2.74</td></tr></tbody></table></div></details>
+    </div>
+  </div>
 
-  </footer>
+  <div class="p-body rv"><h2><span class="no mono">04</span>Drag reduction system</h2><div class="txt">
+    <h3>Flaps that open on the straights</h3>
+    <p>I designed and integrated a servo-actuated drag reduction system. The servo is sized against the hinge moments from the CFD pressure field and sits inside the main element. One long rod runs from the servo arm up to the second element, and a short link carries the motion on to the third, so one servo opens both flaps.</p>
+    <p>I packaged the linkage and servo mount inside the composite element, wired the servo and the driver&#x27;s trigger, and bench tested and tuned the system before it ran on the car.</p>
+  </div></div>
+  <div class="p-wide figs">
+    <figure class="rv " data-zoom><div class="frame "><img src="img/wing-drs-closed-new.jpg" alt="Render of the three elements without endplates, both flaps closed" loading="lazy" decoding="async"></div><figcaption>Closed: full downforce.</figcaption></figure>
+    <figure class="rv " data-zoom><div class="frame "><img src="img/wing-drs-open-new.jpg" alt="Render of the three elements without endplates, both flaps rotated flat" loading="lazy" decoding="async"></div><figcaption>Open: the flaps lie flat for low drag on the straights.</figcaption></figure>
+  </div>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <div class="p-body rv"><h2><span class="no mono">05</span>Building it</h2><div class="txt">
+    <h3>One mold instead of two</h3>
+    <p>The 3D curvature that makes the wing work also makes it hard to build. I programmed CNC toolpaths in Fusion 360 to machine two halves of a male mold instead of a male-plus-female set, suspended the mold so the main element could be wrapped in one piece, and used peel ply in place of Mylar.</p>
+    <h3>Result</h3>
+    <p>15% less material waste and 20+ carbon fiber parts fabricated.</p>
+  </div></div>
+  <div class="p-wide figs">
+    <figure class="rv " data-zoom><div class="frame "><img src="img/wing-mold-cnc.jpg" alt="Foam mold half for the main element being machined on a CNC mill" loading="lazy" decoding="async"></div><figcaption>Machining one half of the main-element mold.</figcaption></figure>
+    <figure class="rv " data-zoom><div class="frame "><img src="img/wing-mold-layup.jpg" alt="The finished foam mold of the main element hung on an aluminum frame" loading="lazy" decoding="async"></div><figcaption>The mold on its frame before layup, hung so the carbon can wrap all the way round.</figcaption></figure>
+  </div>
+  <div class="p-wide figs wg-three">
+    <figure class="rv" data-zoom><div class="frame"><img src="img/wing-demolded.jpg" alt="The curved carbon main element being lifted off its mold outdoors" loading="lazy" decoding="async"></div><figcaption>Lifting the main element off the mold.</figcaption></figure>
+    <figure class="rv" data-zoom><div class="frame"><img src="img/wing-main-element.jpg" alt="The demolded carbon main element held up in the workshop, before trimming" loading="lazy" decoding="async"></div><figcaption>The main element out of the mold, before trimming.</figcaption></figure>
+    <figure class="rv" data-zoom><div class="frame"><img src="img/wing-assembly.jpg" alt="The wing assembled with both endplates and flaps, seen from above on a workbench" loading="lazy" decoding="async"></div><figcaption>Assembled with the endplates and both flaps.</figcaption></figure>
+  </div>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="js/bootstrap.bundle.min.js"></script>
-  <script src="js/validate.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/typed.umd.js"></script>
-  <script src="js/noframework.waypoints.js"></script>
-  <script src="js/purecounter_vanilla.js"></script>
-  <script src="js/glightbox.min.js"></script>
-  <script src="js/imagesloaded.pkgd.min.js"></script>
-  <script src="js/isotope.pkgd.min.js"></script>
-  <script src="js/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="js/main.js"></script>
-
-
-
-</body></html>
+  <div class="p-body rv"><h2><span class="no mono">06</span>On the car</h2><div class="txt">
+    <p>The wing was built in-house and ran on the car with its drag reduction system.</p>
+    <div class="metrics"><div><b>−14%</b><span>weight vs. last year&#x27;s wing</span></div><div><b>+8%</b><span>aerodynamic efficiency</span></div><div><b>+10%</b><span>downforce in CFD</span></div><div><b>2–3%</b><span>faster laps on the car</span></div><div><b>300+</b><span>CFD simulations</span></div><div><b>20+</b><span>carbon fiber parts</span></div></div>
+  </div></div>
+  <div class="p-wide figs">
+    <figure class="rv" data-zoom><div class="frame"><img src="img/wing-car-track.jpg" alt="The F24 car with the curved rear wing on track" loading="lazy" decoding="async"></div><figcaption>The F24 car with the wing at the track. Photo: Gator Motorsports.</figcaption></figure>
+    
+    <figure class="rv " data-zoom><div class="frame "><img src="img/wing-shop.jpg" alt="The finished carbon wing mounted on the car in the workshop" loading="lazy" decoding="async"></div><figcaption>The finished wing on the car.</figcaption></figure>
+  </div>
+  <div class="next"><span class="mono muted">Questions about this project? <a href="index.html#contact">Get in touch</a></span><a href="index.html#work">← Home</a></div>
+</div></main>
+<footer class="footer dark"><div class="wrap">
+  <span>&copy; 2026 Aleksandr Mnatsakanyan</span>
+  <span>Gainesville, FL &middot; <a href="https://www.linkedin.com/in/amnats/">LinkedIn</a></span>
+</div></footer>
+<script src="js/site.js"></script>
+<script>
+// 3D model: loaded when the reader scrolls towards it
+(function(){var s=document.getElementById('v3d');if(!s)return;var done=false;function load(){if(done)return;done=true;['js/wing-mesh.js','js/three-core.js','js/wing-viewer.js'].forEach(function(src){var e=document.createElement('script');e.src=src;e.async=false;document.body.appendChild(e);});}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();load();}},{rootMargin:'600px 0px'});io.observe(s);}else{load();}})();
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+/* ---------- cyclocopter rotor explainer ---------- */
+.rotor{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,1fr);gap:18px 32px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(14px,2.4vw,26px)}
+.rotor svg{display:block;width:100%;height:auto;max-height:72vh;touch-action:none;overflow:visible}
+.rotor .path{fill:none;stroke:var(--line);stroke-width:1.5;stroke-dasharray:4 6}
+.rotor .link{stroke:var(--muted);stroke-width:1.3;stroke-opacity:.65}
+.rotor .blade{fill:var(--ink);stroke:var(--ink);stroke-width:1;stroke-linejoin:round}
+.rotor .pivot{fill:var(--paper);stroke:var(--ink);stroke-width:1.5}
+.rotor .hub{fill:var(--ink-2)}
+.rotor .thrust line{stroke:var(--accent);stroke-width:5;stroke-linecap:round}.rotor .thrust path{fill:var(--accent)}
+.rotor .handle{cursor:grab}.rotor .handle:active{cursor:grabbing}
+.rotor .handle .halo{fill:var(--accent);fill-opacity:.16}.rotor .handle .dot{fill:var(--accent);stroke:#fff;stroke-width:2}
+.rotor .handle:focus-visible .halo{fill-opacity:.34}.rotor .handle:focus{outline:none}
+.rotor .spin{fill:none;stroke:var(--muted);stroke-width:1.5}.rotor .spinh{fill:var(--muted)}
+.rotor-side h3{font-size:1.15rem;margin-bottom:8px}
+.rotor-side p{font-size:.95rem;color:var(--ink-2);line-height:1.55}
+.rotor-read{margin:14px 0;display:grid;gap:0}
+.rotor-read div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+.rotor-read dt{color:var(--muted)}.rotor-read dd{margin:0;font-family:var(--mono);font-size:.88rem}
+.rotor-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.86rem;color:var(--muted);margin:0 0 14px}
+.rotor-key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--accent)}
+.rotor-key i.a{width:18px;height:4px;border-radius:2px;vertical-align:middle}
+.rotor .fine{font-size:.84rem;color:var(--muted);margin:14px 0 0}
+@media (max-width:820px){.rotor{grid-template-columns:1fr}}
+
+/* ---------- cyclocopter 3D assembly viewer ---------- */
+.c3d .v3d-stage{aspect-ratio:16/10}
+.c3d-tip{position:absolute;transform:translate(-50%,-100%);pointer-events:none;white-space:nowrap;font:500 11.5px var(--mono);letter-spacing:.03em;color:#fff;background:rgba(13,17,23,.88);border-radius:7px;padding:5px 9px}
+.c3d-groups{display:flex;flex-wrap:wrap;gap:8px}
+.c3d-groups button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+@media (max-width:640px){.c3d .v3d-stage{aspect-ratio:1/1}}
