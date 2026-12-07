@@ -48,7 +48,7 @@
     <p class="contact-line rv"><a href="mailto:a.mnatsakanyan@ufl.edu">a.mnatsakanyan@ufl.edu</a> &nbsp;·&nbsp; <a href="tel:+13529337444">+1 (352) 933-7444</a> &nbsp;·&nbsp; <a href="https://youtu.be/mIjEwSgFUcE" target="_blank" rel="noopener">My journey (video)</a></p>
 
     <div id="work" class="work-anchor">
-    <p class="tri-hint mono rv"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9"/><path d="M12.5 1.8v2.6H9.9"/></svg>Hover over a project to see it move</p>
+    <p class="tri-hint mono rv"><span class="h-hover"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9"/><path d="M12.5 1.8v2.6H9.9"/></svg>Hover over a project to see it move</span><span class="h-click"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span><span class="h-fine">Click</span><span class="h-touch">Tap</span> a project to learn more</span></span></p>
     <div class="tri rv">
       <a href="Implant.html"><video data-hover muted loop playsinline preload="none" poster="img/tile-implant.jpg" aria-label="Render of the spinal implant turning, with its claws out"><source src="video/tile-implant.mp4" type="video/mp4"></video>
         <span class="cap"><span class="mono">01 · Medical device</span><strong>Spinal fusion implant</strong></span></a>
@@ -56,7 +56,7 @@
         <span class="cap"><span class="mono">02 · Motorsport aero</span><strong>Curved FSAE rear wing</strong></span></a>
       <a href="Vehicle.html"><video data-hover muted loop playsinline preload="none" poster="img/tile-uav.jpg" aria-label="Render of the flying-wing UAV turning"><source src="video/tile-uav.mp4" type="video/mp4"></video>
         <span class="cap"><span class="mono">03 · Aerospace</span><strong>UAV prototyping</strong></span></a>
-      <a href="#research"><video data-hover muted loop playsinline preload="none" poster="img/tile-facade.jpg" aria-label="Simulation of the full bistable façade panel snapping through and back, colored by stress"><source src="video/tile-facade.mp4" type="video/mp4"></video>
+      <a href="Bistable.html"><video data-hover muted loop playsinline preload="none" poster="img/tile-facade.jpg" aria-label="Simulation of the full bistable façade panel snapping through and back, colored by stress"><source src="video/tile-facade.mp4" type="video/mp4"></video>
         <span class="cap"><span class="mono">04 · Research</span><strong>Bistable façade simulation</strong></span></a>
       <a href="Cyclo.html"><video data-hover muted loop playsinline preload="none" poster="img/tile-cyclo.jpg" aria-label="Render of the cyclocopter assembly turning"><source src="video/tile-cyclo.mp4" type="video/mp4"></video>
         <span class="cap"><span class="mono">05 · Coursework</span><strong>Cyclocopter model</strong></span></a>
@@ -73,37 +73,6 @@
     <div class="stat rv"><div class="num">14<small>%</small></div><div class="lbl">lighter FSAE rear wing than last year's, backed by 300+ CFD runs</div></div>
     <div class="stat rv"><div class="num">30<small>%</small></div><div class="lbl">shorter UAV prototyping cycle than IDS's previous process, prototype finished in 3 months</div></div>
     <div class="stat rv"><div class="num">70<small>+</small></div><div class="lbl">façade geometries run on my LS-DYNA workflow, validated on 13 tested specimens</div></div>
-  </div>
-</section>
-
-<section class="sec dark" id="research">
-  <div class="wrap">
-    <div class="research">
-      <div class="vid rv">
-        <video data-auto autoplay muted loop playsinline preload="metadata" poster="video/facade-snap.jpg" aria-label="LS-DYNA simulation of a bistable façade specimen being pulled until it snaps and folds, colored by stress"><source src="video/facade-snap.mp4" type="video/mp4"></video>
-      </div>
-      <div class="rv">
-        <span class="kicker mono">04 · Research · UF Industrial Engineering · 2026</span>
-        <h3>Predicting how a façade snaps, before anyone prints it</h3>
-        <p>Bistable façade panels are extremely sensitive to small changes in geometry. I built a parametric explicit FE model in LS-DYNA that captures their snap-through response, and validated its force-displacement curves against 13 physically tested specimens. A collaborator then used the workflow to run 70+ geometries, so the team can evaluate a new design without fabricating it first.</p>
-        <ul class="chips" style="margin:20px 0 24px"><li>LS-DYNA</li><li>ANSYS Workbench</li><li>Nonlinear transient FEA</li><li>MATLAB</li></ul>
-        <a class="more" href="Bistable.html">Full case study <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="coursework" style="padding-bottom:0">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div><span class="kicker mono">Coursework</span><h2>Where the CAD habits started.</h2></div>
-    </div>
-    <div class="course">
-      <a class="ccard rv" href="Cyclo.html"><img src="img/cyclo-3d.jpg" alt="The cyclocopter assembly from its SolidWorks model" loading="lazy">
-        <div class="body"><span class="mono muted">Computer-Aided Graphics &amp; Design · 2022</span><h4>Cyclocopter model</h4><p>A 380+ part SolidWorks assembly with pitch-adjustable carbon blades and an offset linkage for thrust vectoring.</p></div></a>
-      <a class="ccard rv" href="Slicer.html"><img src="img/slicer-render.jpg" alt="Slicer mechanism render" loading="lazy">
-        <div class="body"><span class="mono muted">Design &amp; Manufacturing Lab · 2023</span><h4>Fruit and vegetable slicer</h4><p>A linkage that turns an air engine's rotation into a straight, stable cutting stroke.</p></div></a>
-    </div>
   </div>
 </section>
 
