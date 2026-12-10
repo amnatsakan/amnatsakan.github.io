@@ -35,18 +35,20 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.02em;line-height:1.08;ma
 .nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
 .nav.scrolled{border-bottom-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.05rem;letter-spacing:-.01em}
-.brand img{width:28px;height:28px;border-radius:7px;background:#000}
+.brand{display:flex;align-items:center;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.2rem;letter-spacing:-.015em;transition:opacity .25s ease}
+/* homepage: the nav name stays hidden while the big name in the hero is on screen (js/site.js) */
+.nav.brand-off .brand{opacity:0;pointer-events:none}
 .nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
 .nav ul a{text-decoration:none;font-size:.92rem;color:var(--ink-2);padding:8px 12px;border-radius:999px;transition:background .15s}
 .nav ul a:hover{background:#e7eaee}
 .nav .cta{background:var(--ink);color:#fff!important}
 .nav .cta:hover{background:#2a313c!important}
-/* phones: the name collapses to the logo so Work, Experience, About and Contact stay in the bar */
+/* phones: the name leaves the bar so Work, Experience, About and Contact fit; the links spread across it */
 @media (max-width:760px){
   .nav .wrap{height:56px;gap:8px}
-  .brand{font-size:0;gap:0}
-  .nav ul{gap:0}
+  .brand{display:none}
+  .nav nav{flex:1}
+  .nav ul{gap:0;justify-content:space-between}
   .nav ul a{font-size:.86rem;padding:7px 9px}
 }
 @media (max-width:360px){.nav ul a{font-size:.8rem;padding:6px 7px}}
@@ -62,7 +64,14 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.02em;line-height:1.08;ma
 
 /* ---------- hero ---------- */
 .hero{padding:clamp(48px,9vw,112px) 0 clamp(32px,5vw,56px)}
-.hero .eyebrow{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);margin-bottom:28px}
+/* who: big name, then the eyebrow line under it (with a photo to the left once there is one) */
+.hero .ident{display:grid;grid-template-columns:1fr;column-gap:clamp(16px,2.4vw,26px);align-items:center;margin-bottom:clamp(28px,4vw,40px)}
+/* the photo slot comes back by adding <img class="portrait" src="img/portrait.jpg" alt="Aleksandr Mnatsakanyan"> as the first child of .ident */
+.hero .ident:has(.portrait){grid-template-columns:auto 1fr}
+.hero .portrait{grid-row:1 / span 2;width:clamp(76px,9vw,112px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:1px solid var(--line);background:#e7eaee}
+.hero .hero-name{font-family:var(--display);font-weight:700;font-size:clamp(1.9rem,4.4vw,3.3rem);line-height:1.02;letter-spacing:-.03em;margin:0;align-self:end}
+.hero .eyebrow{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);margin:12px 0 0;align-self:start}
+@media (max-width:760px){.hero .portrait{grid-row:auto}.hero .hero-name{align-self:center}.hero .eyebrow{grid-column:1 / -1;margin-top:20px}}
 @media (max-width:760px){.hero .eyebrow .eb-sep{display:none}.hero .eyebrow .eb-uni{display:block}}
 .hero .eyebrow .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2fb36d;margin-right:8px;box-shadow:0 0 0 4px #2fb36d22;vertical-align:1px}
 .hero h1{font-size:clamp(2.5rem,7.2vw,5.6rem);font-weight:700;max-width:15ch;letter-spacing:-.035em}
@@ -200,6 +209,9 @@ section,.work-anchor{scroll-margin-top:72px}
 .personal ul{list-style:none;padding:0;margin:0}
 .personal li{padding:14px 0;border-top:1px solid var(--line);color:var(--ink-2)}
 .personal li strong{display:block;color:var(--ink);font-family:var(--display);font-size:1.05rem}
+.personal .watch{display:inline-flex;align-items:center;gap:4px;color:var(--ink);font-weight:600;text-decoration-color:var(--line);text-underline-offset:3px;white-space:nowrap}
+.personal .watch:hover{color:var(--accent-ink)}
+.personal .watch svg{width:14px;height:14px}
 @media (max-width:860px){.personal{grid-template-columns:1fr}}
 
 /* ---------- contact ---------- */

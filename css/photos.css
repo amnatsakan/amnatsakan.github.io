@@ -1,0 +1,69 @@
+/* Photography page. Landing: one equal panel per category (a looping video may stand in for the cover), the hover text on each.
+   A panel opens its category (#id, shown with :target, no script needed); Semester at Sea opens onto one tile per country.
+   Each open view recolors the page from the average color of its photos (rules written into the page by pipeline/photos/build.py). */
+.gal-page{--bg:#0d1117;--paper:#161b22;--line:#2a313b;--ink:#f1f3f6;--ink-2:#d6dbe2;--muted:#9aa4b2;--accent:#ff8a65;
+  transition:background-color .7s ease,color .7s ease}
+.gal-page .nav{transition:background-color .7s ease,border-color .2s}
+.gal-page .nav ul a:hover{background:color-mix(in srgb,var(--ink) 12%,transparent)}
+.gal-page .nav .cta{background:var(--ink);color:var(--bg)!important}
+.gal-page .nav .cta:hover{background:var(--ink-2)!important}
+.gal-page .footer{background:color-mix(in srgb,var(--bg) 70%,#000);transition:background-color .7s ease}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* landing: one equal panel per category, side by side */
+.gal-home{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;height:calc(100svh - 64px);min-height:460px;padding:0 6px 6px}
+.panel,.tile{position:relative;display:block;overflow:hidden;border-radius:10px;background:var(--paper);color:#fff;text-decoration:none;isolation:isolate}
+.panel img,.panel video,.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);transition:transform 1s cubic-bezier(.2,.7,.2,1),filter .5s ease;z-index:-1}
+.panel::after,.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(0,0,0,.72));z-index:-1;pointer-events:none}
+.panel-txt,.tile-txt{position:absolute;left:0;right:0;bottom:0;padding:clamp(18px,2.2vw,28px)}
+.panel strong{display:block;font-family:var(--display);font-size:clamp(1.4rem,2.2vw,2rem);line-height:1.05;letter-spacing:-.02em}
+.panel-desc{display:block;max-width:30ch;font-size:.95rem;line-height:1.45;color:rgba(255,255,255,.88);max-height:0;opacity:0;overflow:hidden;transform:translateY(6px);transition:max-height .5s ease,opacity .4s ease,transform .4s ease,margin .4s ease}
+.panel-n{display:block;margin-top:10px;font-size:.68rem;color:rgba(255,255,255,.7)}
+.panel:hover :is(img,video),.panel:focus-visible :is(img,video),.tile:hover img,.tile:focus-visible img{transform:scale(1.04)}
+.panel:hover .panel-desc,.panel:focus-visible .panel-desc{max-height:8em;opacity:1;transform:none;margin-top:10px}
+@media (hover:hover){.gal-home:hover .panel:not(:hover) :is(img,video),.tiles:hover .tile:not(:hover) img{filter:brightness(.55) saturate(.7)}}
+.panel:focus-visible,.tile:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+@media (hover:none){.panel-desc{max-height:none;opacity:1;transform:none;margin-top:8px}}
+@media (max-width:900px){.gal-home{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:1fr;height:auto;min-height:0}.panel{height:58svh;min-height:300px}}
+
+/* category and country views: bare, one breadcrumb line and the pictures edge to edge */
+.gal-view{display:none;padding:0 6px 6px;scroll-margin-top:64px}
+.gal-view:target{display:block;animation:gal-in .6s ease both}
+.gal:has(.gal-view:target) .gal-home{display:none}
+@keyframes gal-in{from{opacity:0}to{opacity:1}}
+.gal-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:14px 10px 16px;font-size:.95rem;line-height:1.3}
+.crumbs{display:contents}
+.crumbs a{color:var(--muted);text-decoration:none;transition:color .2s}
+.crumbs a:hover,.crumbs a:focus-visible{color:var(--ink)}
+.crumbs span{color:var(--muted);opacity:.5}
+.gal-head h2{margin:0;font-family:inherit;font-size:inherit;line-height:inherit;font-weight:600;letter-spacing:0;color:var(--ink)}
+
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:6px;height:calc(100svh - 64px - 56px);min-height:420px}
+.tile strong{display:block;font-family:var(--display);font-size:clamp(1.05rem,1.6vw,1.35rem);letter-spacing:-.01em}
+@media (max-width:900px){.tiles{grid-template-columns:1fr 1fr;grid-auto-rows:38svh;height:auto;min-height:0}}
+@media (max-width:560px){.tiles{grid-auto-rows:30svh}}
+
+/* justified rows: every photo in a row shares one height, widths follow each photo's shape (--r = width/height).
+   A row grows to fill the width, up to --grow times the base height; a short last row stops there instead of ballooning. */
+.gal{min-height:calc(100svh - 64px)}
+.photos{display:flex;flex-wrap:wrap;gap:6px;--row:clamp(150px,22vw,320px);--grow:1.6}
+.ph{position:relative;flex:var(--r) 1 calc(var(--r) * var(--row));max-width:calc(var(--r) * var(--row) * var(--grow));margin:0;border-radius:8px;overflow:hidden;background:var(--line)}
+@media (max-width:560px){.photos{--grow:2.2}}
+.ph a{display:block;cursor:zoom-in}
+.ph img{display:block;width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ph a:hover img{transform:scale(1.02)}
+.ph a:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+@media (prefers-reduced-motion:reduce){.gal-page,.gal-page .nav{transition:none}.gal-view:target{animation:none}.panel img,.panel video,.tile img,.ph img{transition:none}}
+
+/* viewer */
+.pv{position:fixed;inset:0;z-index:200;background:rgba(6,8,11,.96);display:none;align-items:center;justify-content:center;padding:56px 64px}
+.pv.open{display:flex}
+.pv img{max-width:100%;max-height:calc(100vh - 120px);width:auto;height:auto;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.pv button{position:absolute;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;cursor:pointer;display:grid;place-items:center}
+.pv button:hover{background:rgba(255,255,255,.2)}
+.pv button svg{width:18px;height:18px}
+.pv .pv-close{top:14px;right:14px}
+.pv .pv-prev{left:12px;top:50%;margin-top:-22px}
+.pv .pv-next{right:12px;top:50%;margin-top:-22px}
+.pv .pv-count{position:absolute;top:26px;left:20px;color:#8b95a3;font:500 .74rem var(--mono);letter-spacing:.04em}
+@media (max-width:640px){.pv{padding:64px 8px 64px}.pv .pv-prev,.pv .pv-next{top:auto;bottom:10px;margin:0}}

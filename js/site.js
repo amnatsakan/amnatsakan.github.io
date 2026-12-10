@@ -4,6 +4,12 @@
   if (nav) {
     var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 8); };
     window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    // Homepage: the nav name only appears once the big name in the hero has scrolled away
+    var heroName = document.querySelector('.hero-name');
+    if (heroName && 'IntersectionObserver' in window) {
+      nav.classList.add('brand-off');
+      new IntersectionObserver(function (e) { nav.classList.toggle('brand-off', e[0].isIntersecting); }, { rootMargin: '-64px 0px 0px 0px' }).observe(heroName);
+    }
   }
 
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
