@@ -7,6 +7,10 @@
 .gal-page .nav ul a:hover{background:color-mix(in srgb,var(--ink) 12%,transparent)}
 .gal-page .nav .cta{background:var(--ink);color:var(--bg)!important}
 .gal-page .nav .cta:hover{background:var(--ink-2)!important}
+/* the Photography button and the logo's bar keep one orange on every view; they do not follow the view's own color */
+.gal-page .brand .mark{--mk-accent:#ff8a65}
+.gal-page .nav .photo{background:#ff8a65;color:#0d1117!important}
+.gal-page .nav .photo:hover{background:#ffa488!important}
 .gal-page .footer{background:color-mix(in srgb,var(--bg) 70%,#000);transition:background-color .7s ease}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 

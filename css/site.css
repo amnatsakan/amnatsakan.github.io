@@ -35,23 +35,36 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.02em;line-height:1.08;ma
 .nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
 .nav.scrolled{border-bottom-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{display:flex;align-items:center;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.2rem;letter-spacing:-.015em;transition:opacity .25s ease}
-/* homepage: the nav name stays hidden while the big name in the hero is on screen (js/site.js) */
-.nav.brand-off .brand{opacity:0;pointer-events:none}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.2rem;letter-spacing:-.015em}
+/* the AM mark (pipeline/nav/apply_logo.py): always in the bar, links home; ink follows the text color, the bar is the accent */
+.brand .mark{display:block;height:26px;width:auto;flex:none;--mk-accent:var(--accent)}
+.brand-name{transition:opacity .25s ease}
+/* homepage: the name beside the mark stays hidden while the big name in the hero is on screen (js/site.js) */
+.nav.brand-off .brand-name{opacity:0;pointer-events:none}
 .nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
 .nav ul a{text-decoration:none;font-size:.92rem;color:var(--ink-2);padding:8px 12px;border-radius:999px;transition:background .15s}
 .nav ul a:hover{background:#e7eaee}
 .nav .cta{background:var(--ink);color:#fff!important}
 .nav .cta:hover{background:#2a313c!important}
-/* phones: the name leaves the bar so Work, Experience, About and Contact fit; the links spread across it */
+/* orange Photography button: the word on wide screens, a round camera button on phones so everything still fits */
+.nav .photo{margin:0 4px 0 6px;background:#d0451f;color:#fff!important;font-weight:500}
+.nav .photo:hover{background:var(--accent-ink)!important}
+.nav .photo .cam{display:none;width:18px;height:18px}
+/* phones: the name leaves the bar and only the mark stays, so the links fit; they spread across the rest of the bar */
 @media (max-width:760px){
   .nav .wrap{height:56px;gap:8px}
-  .brand{display:none}
+  .brand-name{display:none}
+  .brand .mark{height:23px}
   .nav nav{flex:1}
   .nav ul{gap:0;justify-content:space-between}
   .nav ul a{font-size:.86rem;padding:7px 9px}
+  .nav ul{align-items:center}
+  .nav .photo{display:flex;margin:0;padding:7px}
+  .nav .photo .cam{display:block}
+  .nav .photo span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 }
-@media (max-width:360px){.nav ul a{font-size:.8rem;padding:6px 7px}}
+@media (max-width:360px){.nav ul a{font-size:.8rem;padding:6px 7px}.nav .photo{padding:6px}}
+@media (max-width:340px){.nav .wrap{gap:4px}.brand .mark{height:20px}.nav ul a{padding:6px 5px}.nav .photo{padding:6px}}
 
 /* ---------- buttons ---------- */
 .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:.95rem;padding:12px 20px;border-radius:999px;border:1px solid var(--ink);transition:transform .15s,background .15s,color .15s}
@@ -90,7 +103,7 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.02em;line-height:1.08;ma
 .tri .cap .mono{opacity:.8;font-size:.7rem}
 .tri .cap strong{display:block;font-family:var(--display);font-size:1.15rem;letter-spacing:-.01em;margin-top:2px}
 /* hint row above the tiles: "click/tap to learn more" everywhere; "hover to see it move" only where a mouse can hover.
-   A small play badge on each tile fades while it plays. */
+   On phones the tiles play on their own as they pass the middle of the screen (js/site.js). No play badge on the tiles. */
 .tri-hint{display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px;margin:clamp(40px,6vw,72px) 0 0;font-size:.72rem;color:var(--muted);letter-spacing:.02em}
 .tri-hint > span{display:inline-flex;align-items:center;gap:8px}
 .tri-hint svg{width:14px;height:14px;flex:none}
@@ -100,12 +113,8 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.02em;line-height:1.08;ma
   .tri-hint .h-hover{display:inline-flex}
   .tri-hint .h-fine{display:inline}
   .tri-hint .h-touch{display:none}
-  .tri a::after{content:"";position:absolute;top:12px;right:12px;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);
-    background:rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5.5 3.8v8.4L12.2 8z' fill='%230d1117'/%3E%3C/svg%3E") 55% 50%/13px no-repeat;
-    transition:opacity .25s ease;pointer-events:none}
-  .tri a:hover::after,.tri a:focus-visible::after{opacity:0}
 }
-@media (prefers-reduced-motion:reduce){.tri-hint .h-hover,.tri a::after{display:none}}
+@media (prefers-reduced-motion:reduce){.tri-hint .h-hover{display:none}}
 @media (max-width:640px){
   .tri{grid-template-columns:1fr 1fr;gap:10px}
   .tri a{aspect-ratio:auto;display:flex;flex-direction:column}

@@ -34,21 +34,53 @@
     vids.forEach(function (v) { vo.observe(v); });
   }
 
-  // Homepage tiles (data-hover): a still until the pointer is over the tile, then the loop plays; back to the still on leave.
-  // Touch screens and reduced motion keep the still.
+  // Homepage tiles (data-hover): a still until asked to move. Reduced motion keeps the stills.
+  // With a mouse: the loop plays while the pointer is over the tile (or it has keyboard focus), back to the still on leave.
+  // On phones and tablets (nothing to hover with): only the row of tiles nearest the middle of the screen plays (two tiles on a phone).
+  // A row has to sit in the middle 60% of the screen below the top bar to play; the rest stay on their stills.
   var hov = document.querySelectorAll('video[data-hover]');
   var canHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var playTile = function (v) { var p = v.play(); if (p && p.catch) p.catch(function(){}); };
+  var stillTile = function (v) { v.pause(); try { v.currentTime = 0; } catch (e) {} };
   hov.forEach(function (v) {
     v.muted = true; v.playsInline = true;
     if (reduce || !canHover) return;
     var box = v.closest('a') || v;
-    var on = function () { var p = v.play(); if (p && p.catch) p.catch(function(){}); };
-    var off = function () { v.pause(); try { v.currentTime = 0; } catch (e) {} };
+    var on = function () { playTile(v); }, off = function () { stillTile(v); };
     box.addEventListener('mouseenter', on); box.addEventListener('focus', on);
     box.addEventListener('mouseleave', off); box.addEventListener('blur', off);
   });
   if (!reduce && canHover && hov.length) {   // fetch the loops once the page has settled, so hovering starts at once
     window.addEventListener('load', function () { setTimeout(function () { hov.forEach(function (v) { v.preload = 'auto'; v.load(); }); }, 1200); });
+  }
+  if (!reduce && !canHover && hov.length) {
+    var tilesQueued = false;
+    var checkTiles = function () {
+      tilesQueued = false;
+      var h = window.innerHeight || document.documentElement.clientHeight;
+      var top = nav ? nav.getBoundingClientRect().bottom : 0; if (top < 0 || top > h / 3) top = 0;   // the sticky bar covers the top of the screen
+      var mid = (top + h) / 2, rows = {}, best = null;
+      hov.forEach(function (v) {
+        var r = v.getBoundingClientRect(); if (!r.height) return;
+        var dy = Math.abs(r.top + r.height / 2 - mid) / (h - top);   // 0 on the middle line, 0.5 at the edge of the screen
+        if (dy > 0.3) return;
+        var row = rows[Math.round(r.top)] || (rows[Math.round(r.top)] = { d: dy, tiles: [] });   // tiles in one row share a top edge
+        row.tiles.push(v); if (v._moving) row.held = true;
+      });
+      for (var k in rows) {
+        var d = rows[k].d - (rows[k].held ? 0.06 : 0);   // the moving row holds on a little, so rows don't flicker at the halfway point
+        if (!best || d < best.d) best = { d: d, tiles: rows[k].tiles };
+      }
+      var keep = best ? best.tiles : [];
+      hov.forEach(function (v) {
+        var on = keep.indexOf(v) >= 0;
+        if (on && !v._moving) { v._moving = true; playTile(v); }
+        else if (!on && v._moving) { v._moving = false; stillTile(v); }
+      });
+    };
+    var queueTiles = function () { if (!tilesQueued) { tilesQueued = true; requestAnimationFrame(checkTiles); } };
+    window.addEventListener('scroll', queueTiles, { passive: true });
+    window.addEventListener('resize', queueTiles); window.addEventListener('load', queueTiles); queueTiles();
   }
 
   // Lightbox for figures marked data-zoom
