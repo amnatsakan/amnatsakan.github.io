@@ -38,14 +38,15 @@
 </div></header>
 
 <main id="main"><div class="wrap">
-  <section class="p-hero">
+  <section class="p-hero has-film">
+    <div class="ph-txt">
     <a class="crumb mono" href="index.html#work">← All work</a>
     <h1 class="rv">Predicting how a façade snaps</h1>
     <p class="outcome rv">A parametric LS-DYNA workflow that captures how bistable façade panels snap, validated on 13 physically tested specimens and then used by a collaborator to run 70+ geometries, so new designs can be judged before they are printed.</p>
     <dl class="facts rv"><div><dt class='mono'>Lab</dt><dd>UF Industrial Engineering</dd></div><div><dt class='mono'>When</dt><dd>May – Sep 2026</dd></div><div><dt class='mono'>Role</dt><dd>Research assistant</dd></div><div><dt class='mono'>With</dt><dd>PI Minhee Kim, PhD researcher Zihan Li</dd></div></dl>
+    </div>
+    <figure class="ph-film rv"><div class="pf-frame"><video data-film autoplay muted loop playsinline controls preload="metadata" poster="video/story-facade.jpg" width="720" height="900" aria-label="The façade project in 39 seconds, a silent video with captions: a building skin that changes shape, the bistable panel, the parametric model and the pipeline that runs every step"><source src="video/story-facade.mp4" type="video/mp4"></video></div></figure>
   </section>
-  <div class="p-cover rv"><video data-auto autoplay muted loop playsinline preload="metadata" poster="video/facade-snap.jpg" width="1280" height="720" aria-label="The simulated specimen being pulled until it snaps and folds, colored by stress"><source src="video/facade-snap.mp4" type="video/mp4"></video></div>
-  <p class="cover-cap rv">The LS-DYNA solve of one specimen, pulled 40 mm. Color is von Mises stress.</p>
 
   <div class="p-body rv"><h2><span class="no mono">01</span>What it is</h2><div class="txt">
     <h3>A panel that holds two shapes</h3>
@@ -70,7 +71,7 @@
         <div class="f3d-legend" id="f3d-legend" data-mode="stress"><span class="s">0 <i></i> 1 MPa+</span><span class="m"><b style="background:#c9ced6"></b>PLA <b style="background:#e2522b;margin-left:8px"></b>TPU</span></div>
         <div class="v3d-read"><span>Pulled <b id="f3d-mm">0.0 mm</b></span><span>Force <b id="f3d-n">0.0 N</b></span></div>
         <div class="v3d-hint">Drag to rotate</div>
-        <div class="v3d-fallback" id="f3d-fallback" hidden>The 3D model needs WebGL and a current browser. The video at the top of the page shows the same solve.</div>
+        <div class="v3d-fallback" id="f3d-fallback" hidden>The 3D model needs WebGL and a current browser. <a href="video/facade-snap.mp4">Watch the same solve as a video.</a></div>
       </div>
       <div class="v3d-ctrl">
         <div class="v3d-slider"><label for="f3d-pull">Pull the edge</label><input id="f3d-pull" type="range" min="0" max="1000" value="0" step="1" aria-valuetext="Pulled 0 millimetres"></div>

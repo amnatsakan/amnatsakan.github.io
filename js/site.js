@@ -1,4 +1,4 @@
-// amnats.me: nav shadow, scroll reveal, lightbox, reduced-motion video handling
+// amnats.me: nav shadow, scroll reveal, project film bar, lightbox, reduced-motion video handling
 (function () {
   var nav = document.querySelector('.nav');
   if (nav) {
@@ -33,6 +33,47 @@
     }, { threshold: 0.25 });
     vids.forEach(function (v) { vo.observe(v); });
   }
+
+  // Project film beside the title (video[data-film]): plays silently while it is on screen and gets a small bar of its own
+  // (pause, scrub, time). Once the visitor pauses it, it stays paused. Reduced motion: it waits on its still for a press of play.
+  // Without scripts the tag's own controls show instead.
+  document.querySelectorAll('video[data-film]').forEach(function (v) {
+    var frame = v.parentNode, held = reduce, dragging = false, raf = 0;
+    v.muted = true; v.playsInline = true; v.controls = false;
+    if (reduce) { v.removeAttribute('autoplay'); v.pause(); try { v.currentTime = 0; } catch (e) {} }
+    var bar = document.createElement('div'); bar.className = 'pf-bar';
+    bar.innerHTML = '<button type="button" class="pf-play"><svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 1.5h3v11h-3zM8.5 1.5h3v11h-3z" fill="currentColor"/></svg><svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.2 12.5 7 3 12.8z" fill="currentColor"/></svg></button>' +
+      '<input class="pf-seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Position in the video"><span class="pf-time mono" aria-hidden="true"></span>';
+    frame.parentNode.insertBefore(bar, frame.nextSibling);
+    var btn = bar.querySelector('.pf-play'), seek = bar.querySelector('.pf-seek'), time = bar.querySelector('.pf-time');
+    var mmss = function (s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); };
+    var go = function () { var p = v.play(); if (p && p.catch) p.catch(function(){}); };
+    var draw = function () {
+      var d = v.duration || 0, f = d ? v.currentTime / d : 0;
+      if (!dragging) seek.value = Math.round(f * 1000);
+      seek.style.setProperty('--p', (seek.value / 10) + '%');
+      time.textContent = mmss(v.currentTime) + ' / ' + mmss(d);
+    };
+    var tick = function () { draw(); raf = v.paused ? 0 : requestAnimationFrame(tick); };
+    var state = function () {
+      btn.setAttribute('data-state', v.paused ? 'paused' : 'playing');
+      frame.classList.toggle('is-paused', v.paused);   // a play mark over the picture after a moment, e.g. when the phone blocks autoplay
+      btn.setAttribute('aria-label', v.paused ? 'Play the video' : 'Pause the video');
+      if (!v.paused && !raf) raf = requestAnimationFrame(tick);
+    };
+    var toggle = function () { if (v.paused) { held = false; go(); } else { held = true; v.pause(); } };
+    btn.addEventListener('click', toggle); v.addEventListener('click', toggle);
+    v.addEventListener('play', state); v.addEventListener('pause', state);
+    v.addEventListener('loadedmetadata', draw); v.addEventListener('timeupdate', draw); v.addEventListener('seeked', draw);
+    seek.addEventListener('input', function () { dragging = true; if (v.duration) v.currentTime = seek.value / 1000 * v.duration; draw(); });
+    seek.addEventListener('change', function () { dragging = false; });
+    state(); draw();
+    if (!reduce && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { if (!held) go(); } else if (!v.paused) { v.pause(); } });
+      }, { threshold: 0.3 }).observe(frame);
+    }
+  });
 
   // Homepage tiles (data-hover): a still until asked to move. Reduced motion keeps the stills.
   // With a mouse: the loop plays while the pointer is over the tile (or it has keyboard focus), back to the still on leave.
