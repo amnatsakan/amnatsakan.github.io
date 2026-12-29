@@ -12,8 +12,22 @@
   function syncVideo() {
     var home = !openView();
     Array.prototype.forEach.call(vids, function (v) {
-      if (home && !still) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause();
+      if (!v.parentNode) return;   // already swapped for the moving picture
+      if (home && !still) {
+        var p = v.play();
+        if (p && p.catch) p.catch(function (e) { if (e && (e.name === 'NotAllowedError' || e.name === 'NotSupportedError')) movingPicture(v); });
+      } else v.pause();
     });
+  }
+  // Phones can refuse to start any video by themselves (iPhones do it to save power or when hot). An animated picture is not held back,
+  // so the same loop takes the video's place: the still first, then the moving one once it has loaded. The panel stays a plain link.
+  // The video tag has no autoplay attribute on purpose: with it, iPhones draw a play button over a video they refuse to start.
+  function movingPicture(v) {
+    var src = v.getAttribute('data-moving'); if (!src || !v.parentNode) return;
+    var pic = document.createElement('img'); pic.alt = ''; pic.src = v.poster;
+    v.parentNode.replaceChild(pic, v);
+    v.removeAttribute('src'); v.load();   // stop fetching the video
+    var full = new Image(); full.onload = function () { pic.src = src; }; full.src = src;
   }
   syncVideo();
 
